@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-11-28T13:56:57+00:00",
+ "fetched_at": "2026-11-28T18:01:37+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7532,
+ "row_count": 7535,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -52896,6 +52896,27 @@
    "injury": "Left Knee Soreness",
    "date": "2026-11-27",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Steven Adams",
+   "status": "Out",
+   "injury": "Right Patellofemoral Pain",
+   "date": "2026-11-28",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Grayson Allen",
+   "status": "Probable",
+   "injury": "Concussion Protocol",
+   "date": "2026-11-28",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Ryan Kalkbrenner",
+   "status": "Available",
+   "injury": "Left Hip Soreness / Tightness",
+   "date": "2026-11-28",
+   "prevStatus": "Probable"
   }
  ]
 }
