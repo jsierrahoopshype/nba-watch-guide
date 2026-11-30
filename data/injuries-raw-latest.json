@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-11-29T21:23:39+00:00",
+ "fetched_at": "2026-11-30T03:45:24+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7604,
+ "row_count": 7622,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -53402,6 +53402,132 @@
    "player": "Robert Williams",
    "status": "Questionable",
    "injury": "Illness",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Available",
+   "injury": "Left Achilles Discomfort",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Anthony Black",
+   "status": "Available",
+   "injury": "Back Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Zion Williamson",
+   "status": "Out",
+   "injury": "Left Thigh Contusion Injury Management",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Daniel Gafford",
+   "status": "Questionable",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kyrie Irving",
+   "status": "Available",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tyler Herro",
+   "status": "Available",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "status": "Available",
+   "injury": "Left Ankle Tenosynovitis",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaime Jaquez",
+   "status": "Available",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Available",
+   "injury": "Left Foot Inflammation / Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Myles Turner",
+   "status": "Out",
+   "injury": "Right Knee Sprain",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Gui Santos",
+   "status": "Available",
+   "injury": "Left Knee Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Rudy Gobert",
+   "status": "Available",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Deni Avdija",
+   "status": "Left Game",
+   "injury": "Left Foot Inflammation / Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Deni Avdija",
+   "status": "Left Game",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-11-29",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Spencer Jones",
+   "status": "Left Game",
+   "injury": "Left Thumb Sprain",
    "date": "2026-11-29",
    "prevStatus": "Available"
   }
