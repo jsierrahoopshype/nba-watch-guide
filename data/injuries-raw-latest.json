@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-11-30T16:38:14+00:00",
+ "fetched_at": "2026-11-30T23:12:09+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7622,
+ "row_count": 7620,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -52891,559 +52891,354 @@
    "prevStatus": "Questionable"
   },
   {
-   "player": "Grayson Allen",
-   "status": "Available",
-   "injury": "Concussion Protocol",
-   "date": "2026-11-28",
-   "prevStatus": "Probable"
-  },
-  {
-   "player": "Duncan Robinson",
-   "status": "Doubtful",
-   "injury": "Left Quadriceps Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Out",
-   "eta": "1-2 weeks"
-  },
-  {
-   "player": "Quenton Jackson",
+   "player": "Paul George",
    "status": "Out",
-   "injury": "Personal Reasons",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "TJ McConnell",
-   "status": "Questionable",
-   "injury": "Left Hamstring Injury Management",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Tyler Herro",
-   "status": "Out",
-   "injury": "Right Foot Inflammation / Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Jaime Jaquez",
-   "status": "Out",
-   "injury": "Right Ankle Impingement",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Kyle Kuzma",
-   "status": "Out",
-   "injury": "Left Foot Inflammation / Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Anthony Black",
-   "status": "Out",
-   "injury": "Back Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Dominick Barlow",
-   "status": "Out",
-   "injury": "Low Back Injury Management",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "status": "Questionable",
-   "injury": "Left Hand Sprain",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Joel Embiid",
-   "status": "Out",
-   "injury": "Right Foot Plantar Fascia Injury Management",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "LeBron James",
-   "status": "Out",
-   "injury": "Low Back / Sciatica Management",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "status": "Questionable",
-   "injury": "Left Knee Contusion / Bone Bruise",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Immanuel Quickley",
-   "status": "Questionable",
-   "injury": "Right Foot Inflammation / Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Ja'Kobe Walter",
-   "status": "Questionable",
-   "injury": "Right Quadriceps Contusion",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Anthony Davis",
-   "status": "Out",
-   "injury": "Illness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "De'Aaron Fox",
-   "status": "Available",
-   "injury": "Right Shin Contusion",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Dylan Harper",
-   "status": "Available",
-   "injury": "Left Hip External Rotator Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "De'Aaron Fox",
-   "status": "Available",
-   "injury": "Right Shin Contusion",
-   "date": "2026-11-27",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Dylan Harper",
-   "status": "Available",
-   "injury": "Left Hip External Rotator Strain",
-   "date": "2026-11-27",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "OG Anunoby",
-   "status": "Questionable",
-   "injury": "Left Calf Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "status": "Questionable",
-   "injury": "Right Plantar Fasciitis",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Josh Hart",
-   "status": "Questionable",
-   "injury": "Left Calf Tightness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Miles McBride",
-   "status": "Questionable",
-   "injury": "Left Athletic Pubalgia",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Moussa Diabate",
-   "status": "Questionable",
-   "injury": "Illness",
-   "date": "2026-11-28",
+   "injury": "Rest",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   },
   {
    "player": "Mitchell Robinson",
    "status": "Questionable",
    "injury": "Illness",
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "prevStatus": "Out"
   },
   {
-   "player": "OG Anunoby",
-   "status": "Questionable",
-   "injury": "Left Calf Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Andre Drummond",
-   "status": "Out",
-   "injury": "Concussion",
-   "date": "2026-11-27",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Zach Edey",
-   "status": "Doubtful",
-   "injury": "Left Ankle Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Isaiah Stewart",
-   "status": "Questionable",
-   "injury": "Right Hip Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Keldon Johnson",
-   "status": "Questionable",
-   "injury": "Left Knee Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
+   "player": "Grayson Allen",
+   "status": "Available",
+   "injury": "Concussion Protocol",
+   "date": "2026-11-30",
+   "prevStatus": "Probable"
   },
   {
    "player": "Noa Essengue",
    "status": "Available",
    "injury": "Right Thumb Sprain",
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "prevStatus": "Probable"
   },
   {
    "player": "Josh Giddey",
    "status": "Out",
    "injury": "Right Ankle Soreness",
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "prevStatus": "Questionable"
   },
   {
    "player": "Jalen Smith",
    "status": "Available",
    "injury": "Gastrointestinal Illness",
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "prevStatus": "Probable"
   },
   {
-   "player": "Moussa Diabate",
-   "status": "Out",
+   "player": "Daniel Gafford",
+   "status": "Probable",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kyrie Irving",
+   "status": "Available",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Christian Braun",
+   "status": "Questionable",
    "injury": "Illness",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "DeMar DeRozan",
+   "status": "Questionable",
+   "injury": "Low Back Spasms",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Aaron Gordon",
+   "status": "Questionable",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Spencer Jones",
+   "status": "Out",
+   "injury": "Left Thumb Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jamal Murray",
+   "status": "Questionable",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kevin Huerter",
+   "status": "Questionable",
+   "injury": "Left Calf Contusion",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Questionable",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Duncan Robinson",
+   "status": "Questionable",
+   "injury": "Left Quadriceps Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Out",
+   "eta": "1-2 weeks"
+  },
+  {
+   "player": "Steven Adams",
+   "status": "Available",
+   "injury": "Right Patellofemoral Pain",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "status": "Out",
+   "injury": "Left Knee Hyperextension",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
   },
   {
    "player": "TJ McConnell",
    "status": "Available",
    "injury": "Left Hamstring Injury Management",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Mo Bamba",
-   "status": "Questionable",
-   "injury": "Illness",
-   "date": "2026-11-28",
+   "date": "2026-11-30",
    "prevStatus": "Out"
-  },
-  {
-   "player": "Sviatoslav Mykhailiuk",
-   "status": "Questionable",
-   "injury": "Left Calf Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Kentavious Caldwell-Pope",
-   "status": "Available",
-   "injury": "Left Hand Sprain",
-   "date": "2026-11-28",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Gui Santos",
-   "status": "Questionable",
-   "injury": "Left Knee Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
   },
   {
    "player": "Yanic Konan Niederhauser",
-   "status": "Questionable",
-   "injury": "Right Toe Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "status": "Questionable",
-   "injury": "Left Plantar Fasciitis",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Ja Morant",
-   "status": "Questionable",
-   "injury": "Left Hamstring Strain",
-   "date": "2026-11-28",
-   "prevStatus": "Out",
-   "eta": "4-6 weeks"
-  },
-  {
-   "player": "Rudy Gobert",
-   "status": "Questionable",
-   "injury": "Right Foot Inflammation / Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Zach LaVine",
-   "status": "Questionable",
-   "injury": "Right Knee Soreness",
-   "date": "2026-11-28",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Felix Okpara",
-   "status": "Left Game",
-   "injury": "Illness",
-   "date": "2026-11-28",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Felix Okpara",
    "status": "Out",
-   "injury": "League Suspension",
-   "date": "2026-11-28",
+   "injury": "Right Toe Soreness",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   },
   {
    "player": "Zach Edey",
    "status": "Out",
    "injury": "Left Ankle Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Doubtful"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "status": "Out",
-   "injury": "Left Plantar Fasciitis",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Duncan Robinson",
-   "status": "Out",
-   "injury": "Left Quadriceps Strain",
-   "date": "2026-11-29",
-   "prevStatus": "Doubtful",
-   "eta": "1-2 weeks"
-  },
-  {
-   "player": "Jordan Clarkson",
-   "status": "Probable",
-   "injury": "Right Plantar Fasciitis",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Miles McBride",
-   "status": "Probable",
-   "injury": "Left Athletic Pubalgia",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Anthony Black",
-   "status": "Questionable",
-   "injury": "Back Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Out"
-  },
-  {
-   "player": "Jaylen Clark",
-   "status": "Out",
-   "injury": "Right Hamstring Strain",
-   "date": "2026-11-15",
-   "prevStatus": "Out",
-   "eta": "10-15 days"
-  },
-  {
-   "player": "Mitchell Robinson",
-   "status": "Out",
-   "injury": "Illness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Zach LaVine",
-   "status": "Out",
-   "injury": "Right Knee Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Keldon Johnson",
-   "status": "Available",
-   "injury": "Left Knee Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Available"
   },
   {
    "player": "Isaiah Stewart",
    "status": "Available",
    "injury": "Right Hip Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Out"
   },
   {
-   "player": "Giannis Antetokounmpo",
+   "player": "Jaime Jaquez",
    "status": "Questionable",
-   "injury": "Right Groin Tendinitis",
-   "date": "2026-11-29",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   },
   {
-   "player": "Giannis Antetokounmpo",
-   "status": "Questionable",
-   "injury": "Left Achilles Discomfort",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Mo Bamba",
-   "status": "Available",
-   "injury": "Illness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Sviatoslav Mykhailiuk",
+   "player": "Myles Turner",
    "status": "Out",
-   "injury": "Left Calf Strain",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "injury": "Right MCL Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
   },
   {
-   "player": "Yanic Konan Niederhauser",
+   "player": "Herb Jones",
    "status": "Out",
-   "injury": "Right Toe Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "injury": "Right Knee Tendinitis",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
   },
   {
-   "player": "Zion Williamson",
-   "status": "Questionable",
-   "injury": "Left Thigh Contusion Injury Management",
-   "date": "2026-11-29",
+   "player": "Bennedict Mathurin",
+   "status": "Probable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Yves Missi",
+   "status": "Out",
+   "injury": "Left Knee Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Out",
+   "injury": "Bilateral Patellar Tendinopathy",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   },
   {
    "player": "OG Anunoby",
    "status": "Available",
    "injury": "Left Calf Strain",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Out"
   },
   {
    "player": "Jordan Clarkson",
    "status": "Available",
    "injury": "Right Plantar Fasciitis",
-   "date": "2026-11-29",
-   "prevStatus": "Probable"
+   "date": "2026-11-30",
+   "prevStatus": "Out"
   },
   {
    "player": "Josh Hart",
    "status": "Out",
    "injury": "Left Calf Tightness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Available"
   },
   {
    "player": "Miles McBride",
    "status": "Available",
    "injury": "Left Athletic Pubalgia",
-   "date": "2026-11-29",
-   "prevStatus": "Probable"
-  },
-  {
-   "player": "Collin Murray-Boyles",
-   "status": "Available",
-   "injury": "Left Knee Contusion / Bone Bruise",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Immanuel Quickley",
-   "status": "Available",
-   "injury": "Right Foot Inflammation / Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Ja'Kobe Walter",
-   "status": "Available",
-   "injury": "Right Quadriceps Contusion",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Ja Morant",
-   "status": "Available",
-   "injury": "Left Hamstring Strain",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Robert Williams",
-   "status": "Questionable",
-   "injury": "Illness",
-   "date": "2026-11-29",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Giannis Antetokounmpo",
-   "status": "Available",
-   "injury": "Left Achilles Discomfort",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "date": "2026-11-30",
+   "prevStatus": "Out"
   },
   {
    "player": "Anthony Black",
    "status": "Available",
    "injury": "Back Soreness",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Out",
+   "injury": "Low Back Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Out",
+   "injury": "Right Foot Plantar Fascia Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Out",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Ja Morant",
+   "status": "Available",
+   "injury": "Left Hamstring Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
   },
   {
    "player": "Robert Williams",
    "status": "Out",
    "injury": "Illness",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "status": "Available",
+   "injury": "Right Shin Contusion",
+   "date": "2026-11-30",
    "prevStatus": "Questionable"
   },
   {
-   "player": "Zion Williamson",
+   "player": "Dylan Harper",
    "status": "Out",
-   "injury": "Left Thigh Contusion Injury Management",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
+   "injury": "Left Hip External Rotator Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable",
+   "eta": "1-3 weeks"
   },
   {
-   "player": "Anthony Davis",
+   "player": "Keldon Johnson",
+   "status": "Questionable",
+   "injury": "Left Knee Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Out",
+   "injury": "Low Back Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Mo Bamba",
    "status": "Available",
    "injury": "Illness",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Sviatoslav Mykhailiuk",
+   "status": "Out",
+   "injury": "Left Calf Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grayson Allen",
+   "status": "Available",
+   "injury": "Concussion Protocol",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Available",
+   "injury": "Right Thumb Sprain",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Out",
+   "injury": "Right Ankle Soreness",
    "date": "2026-11-29",
    "prevStatus": "Out"
   },
   {
-   "player": "Daniel Gafford",
-   "status": "Questionable",
-   "injury": "Right Shoulder Stinger",
+   "player": "Jalen Smith",
+   "status": "Available",
+   "injury": "Gastrointestinal Illness",
    "date": "2026-11-29",
    "prevStatus": "Available"
   },
@@ -53452,83 +53247,274 @@
    "status": "Available",
    "injury": "Left Knee Injury Management",
    "date": "2026-11-29",
-   "prevStatus": "Out"
+   "prevStatus": "Available"
   },
   {
    "player": "Caleb Martin",
    "status": "Doubtful",
    "injury": "Left Ankle Sprain",
    "date": "2026-11-29",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-11-29",
    "prevStatus": "Available"
   },
   {
-   "player": "Tyler Herro",
-   "status": "Available",
-   "injury": "Right Foot Inflammation / Soreness",
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Soreness",
    "date": "2026-11-29",
    "prevStatus": "Out"
   },
   {
-   "player": "Kasparas Jakucionis",
-   "status": "Available",
-   "injury": "Left Ankle Tenosynovitis",
+   "player": "Zach Edey",
+   "status": "Out",
+   "injury": "Left Ankle Soreness",
    "date": "2026-11-29",
    "prevStatus": "Out"
   },
   {
-   "player": "Jaime Jaquez",
+   "player": "Isaiah Stewart",
    "status": "Available",
-   "injury": "Right Ankle Impingement",
+   "injury": "Right Hip Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Available",
+   "injury": "Left Calf Strain",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Available",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Josh Hart",
+   "status": "Out",
+   "injury": "Left Calf Tightness",
    "date": "2026-11-29",
    "prevStatus": "Out"
   },
   {
-   "player": "Kyle Kuzma",
+   "player": "Miles McBride",
    "status": "Available",
-   "injury": "Left Foot Inflammation / Soreness",
+   "injury": "Left Athletic Pubalgia",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Ja Morant",
+   "status": "Available",
+   "injury": "Left Hamstring Strain",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Out",
+   "injury": "Illness",
    "date": "2026-11-29",
    "prevStatus": "Out"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "status": "Available",
+   "injury": "Right Shin Contusion",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Sviatoslav Mykhailiuk",
+   "status": "Out",
+   "injury": "Left Calf Strain",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Mo Bamba",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
   },
   {
    "player": "Myles Turner",
    "status": "Out",
-   "injury": "Right Knee Sprain",
+   "injury": "Right MCL Sprain",
    "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Anthony Black",
+   "status": "Available",
+   "injury": "Back Soreness",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Out",
+   "injury": "Low Back Injury Management",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Out",
+   "injury": "Right Foot Plantar Fascia Injury Management",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Out",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-11-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Probable",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Leonard Miller",
+   "status": "Questionable",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Out",
+   "injury": "Left Hip External Rotator Strain",
+   "date": "2026-11-29",
+   "prevStatus": "Out",
+   "eta": "1-3 weeks"
+  },
+  {
+   "player": "Josh Hart",
+   "status": "Questionable",
+   "injury": "Left Calf Tightness",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nate Bittle",
+   "status": "Available",
+   "injury": "Right Foot Avulsion Fracture",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Allen Graves",
+   "status": "Questionable",
+   "injury": "Left Hip Pointer",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "status": "Probable",
+   "injury": "Left Hamstring Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Out",
+   "eta": "4-5 weeks"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Questionable",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Isaiah Stewart",
+   "status": "Questionable",
+   "injury": "Right Hip Impingement",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Probable",
+   "injury": "Low Back Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Available",
+   "injury": "Right Foot Plantar Fascia Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Available",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Questionable",
+   "injury": "Left Posterior Tibialis Tightness",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Questionable",
+   "injury": "Left Hip Inflammation",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Questionable",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Brandin Podziemski",
+   "status": "Questionable",
+   "injury": "Left Knee Contusion / Bone Bruise",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   },
   {
    "player": "Gui Santos",
-   "status": "Available",
+   "status": "Questionable",
    "injury": "Left Knee Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Rudy Gobert",
-   "status": "Available",
-   "injury": "Right Foot Inflammation / Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Questionable"
-  },
-  {
-   "player": "Deni Avdija",
-   "status": "Left Game",
-   "injury": "Left Foot Inflammation / Soreness",
-   "date": "2026-11-29",
-   "prevStatus": "Available"
-  },
-  {
-   "player": "Deni Avdija",
-   "status": "Left Game",
-   "injury": "Right Quadriceps Contusion",
-   "date": "2026-11-29",
-   "prevStatus": "Left Game"
-  },
-  {
-   "player": "Spencer Jones",
-   "status": "Left Game",
-   "injury": "Left Thumb Sprain",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "prevStatus": "Available"
   }
  ]
