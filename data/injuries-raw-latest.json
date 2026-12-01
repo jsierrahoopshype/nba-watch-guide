@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-01T18:10:24+00:00",
+ "fetched_at": "2026-12-01T23:31:23+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7640,
+ "row_count": 7684,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -53656,6 +53656,315 @@
    "injury": "Left Plantar Fasciitis",
    "date": "2026-11-30",
    "prevStatus": "Probable"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Available",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Probable",
+   "injury": "Left Posterior Tibialis Tightness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Out",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Hart",
+   "status": "Out",
+   "injury": "Left Calf Tightness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Norchad Omier",
+   "status": "Out",
+   "injury": "",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Norchad Omier",
+   "status": "Out",
+   "injury": "Left Foot Torn Plantar Fascia",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Norchad Omier",
+   "status": "Out",
+   "injury": "Left Foot Torn Plantar Fascia",
+   "date": "2026-12-01",
+   "prevStatus": "Out",
+   "eta": "3-6 weeks"
+  },
+  {
+   "player": "Fred VanVleet",
+   "status": "Out",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kevin Porter",
+   "status": "Available",
+   "injury": "Returnto Competition Reconditioning",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Paul George",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "James Harden",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Christian Braun",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "DeMar DeRozan",
+   "status": "Available",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Aaron Gordon",
+   "status": "Available",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jamal Murray",
+   "status": "Available",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Cade Cunningham",
+   "status": "Questionable",
+   "injury": "Right Knee Tendinopathy",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kevin Huerter",
+   "status": "Questionable",
+   "injury": "Left Calf Contusion",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Questionable",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nickeil Alexander-Walker",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "James Harden",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Marcus Sasser",
+   "status": "Out",
+   "injury": "Left Tibialis Posterior Tendinopathy",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "status": "Available",
+   "injury": "Left Hamstring Strain",
+   "date": "2026-12-01",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "status": "Questionable",
+   "injury": "Back Spasm",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Available",
+   "injury": "Left Posterior Tibialis Tightness",
+   "date": "2026-12-01",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Available",
+   "injury": "Left Hip Inflammation",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Questionable",
+   "injury": "Right Knee Tendinitis",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yves Missi",
+   "status": "Questionable",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Probable",
+   "injury": "Bilateral Patellar Tendinopathy",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Available",
+   "injury": "Low Back Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Stephon Castle",
+   "status": "Out",
+   "injury": "Right Hip Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Julian Champagnie",
+   "status": "Questionable",
+   "injury": "Left Hamstring Tightness",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Available",
+   "injury": "Left Hip External Rotator Strain",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Available",
+   "injury": "Low Back Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "status": "Available",
+   "injury": "Left Ankle Tenosynovitis",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Leonard Miller",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Aday Mara",
+   "status": "Available",
+   "injury": "Right Shin Contusion",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nikola Topic",
+   "status": "Available",
+   "injury": "Left Hip Strain",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Stewart",
+   "status": "Available",
+   "injury": "Right Hip Impingement",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
   }
  ]
 }
