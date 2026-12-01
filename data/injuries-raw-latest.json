@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-11-30T23:12:09+00:00",
+ "fetched_at": "2026-12-01T03:59:22+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7620,
+ "row_count": 7640,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -53516,6 +53516,146 @@
    "injury": "Left Knee Soreness",
    "date": "2026-11-30",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Christian Braun",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "DeMar DeRozan",
+   "status": "Out",
+   "injury": "Low Back Spasms",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Aaron Gordon",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jamal Murray",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kevin Huerter",
+   "status": "Out",
+   "injury": "Left Calf Contusion",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Out",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Duncan Robinson",
+   "status": "Available",
+   "injury": "Left Quadriceps Strain",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Felix Okpara",
+   "status": "Out",
+   "injury": "League Suspension",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Felix Okpara",
+   "status": "Out",
+   "injury": "League Suspension",
+   "date": "2026-11-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Questionable",
+   "injury": "Right Toe Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Keldon Johnson",
+   "status": "Available",
+   "injury": "Left Knee Soreness",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jaime Jaquez",
+   "status": "Out",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Daniel Gafford",
+   "status": "Available",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-11-30",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-11-30",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Deni Avdija",
+   "status": "Questionable",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Chris Youngblood",
+   "status": "Questionable",
+   "injury": "Right Heel Contusion / Bone Bruise",
+   "date": "2026-11-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-11-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Questionable",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-11-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Available",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-11-30",
+   "prevStatus": "Probable"
   }
  ]
 }
