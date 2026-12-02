@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-01T23:31:23+00:00",
+ "fetched_at": "2026-12-02T07:38:58+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7684,
+ "row_count": 7692,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -53965,6 +53965,62 @@
    "injury": "Right Hip Impingement",
    "date": "2026-12-01",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Allen Graves",
+   "status": "Available",
+   "injury": "Left Hip Pointer",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Available",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Brandin Podziemski",
+   "status": "Available",
+   "injury": "Left Knee Contusion / Bone Bruise",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gui Santos",
+   "status": "Available",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Maxime Raynaud",
+   "status": "Available",
+   "injury": "Right Patella Subluxation",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Deni Avdija",
+   "status": "Available",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Chris Youngblood",
+   "status": "Out",
+   "injury": "Right Heel Contusion / Bone Bruise",
+   "date": "2026-12-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Green",
+   "status": "Left Game",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-01",
+   "prevStatus": "Available"
   }
  ]
 }
