@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-02T23:26:23+00:00",
+ "fetched_at": "2026-12-03T04:39:54+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7719,
+ "row_count": 7737,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54210,6 +54210,134 @@
    "injury": "Right Wrist Sprain",
    "date": "2026-12-02",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Christian Braun",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-10-24",
+   "prevStatus": "Out",
+   "eta": "7-8 weeks"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Out",
+   "injury": "Right Knee Soreness",
+   "date": "2026-11-25",
+   "prevStatus": "Out",
+   "eta": "3-4 weeks"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "status": "Out",
+   "injury": "Right Achilles Soreness",
+   "date": "2026-12-02",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-02",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Jaime Jaquez",
+   "status": "Available",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-12-02",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Yves Missi",
+   "status": "Available",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-02",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Available",
+   "injury": "Bilateral Patellar Tendinopathy",
+   "date": "2026-12-02",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Julian Champagnie",
+   "status": "Available",
+   "injury": "Left Hamstring Tightness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Scottie Barnes",
+   "status": "Out",
+   "injury": "Right Knee Soreness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Hart",
+   "status": "Available",
+   "injury": "Left Calf Tightness",
+   "date": "2026-12-02",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Rudy Gobert",
+   "status": "Out",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jalen Green",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-02",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-02",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Chris Youngblood",
+   "status": "Questionable",
+   "injury": "Right Heel Contusion / Bone Bruise",
+   "date": "2026-12-02",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Josh Green",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-02",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "status": "Left Game",
+   "injury": "Right Rib Injury",
+   "date": "2026-12-02",
+   "prevStatus": "Available"
   }
  ]
 }
