@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-04T11:19:17+00:00",
+ "fetched_at": "2026-12-04T18:48:57+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7750,
+ "row_count": 7753,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54429,6 +54429,28 @@
    "injury": "Right Ankle Sprain",
    "date": "2026-12-03",
    "prevStatus": "Left Game"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-12-04",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Jones Fracture",
+   "date": "2026-12-04",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Jones Fracture",
+   "date": "2026-12-04",
+   "prevStatus": "Out",
+   "eta": "10-12 weeks"
   }
  ]
 }
