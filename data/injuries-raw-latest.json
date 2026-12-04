@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-03T21:52:09+00:00",
+ "fetched_at": "2026-12-04T02:36:34+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7740,
+ "row_count": 7750,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54359,6 +54359,76 @@
    "injury": "Right Heel Contusion / Bone Bruise",
    "date": "2026-12-03",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Available",
+   "injury": "Low Back Injury Management",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Available",
+   "injury": "Right Foot Plantar Fascia Injury Management",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Available",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Questionable",
+   "injury": "Right Groin Strain",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Marcus Sasser",
+   "status": "Doubtful",
+   "injury": "Left Tibialis Posterior Tendinopathy",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephon Castle",
+   "status": "Available",
+   "injury": "Right Hip Injury Management",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "James Harden",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-03",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Left Game",
+   "injury": "Left Hip Inflammation",
+   "date": "2026-12-03",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Left Game",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-03",
+   "prevStatus": "Left Game"
   }
  ]
 }
