@@ -1,56 +1,68 @@
 {
- "date": "2026-12-04",
+ "date": "2026-12-05",
  "games": {
-  "0022601202": [
+  "0022601201": [
    {
-    "text": "LeBron James averages 28.0 points in his last 10 games against the Hawks (22.7 over his last two seasons)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/lebron-james-2544.html",
+    "text": "Paul George (BOS) needs 2 steals to pass Gus Williams for 30th all-time (1,637 now; averaging 2.0)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/paul-george-202331.html",
+    "kind": "milestone",
+    "anchor": "Paul George"
+   },
+   {
+    "text": "Jayson Tatum averages 31.1 points in his last 10 games against the Pistons (26.1 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/jayson-tatum-1628369.html",
     "kind": "vs_opponent",
-    "anchor": "LeBron James"
+    "anchor": "Jayson Tatum"
    },
    {
-    "text": "Last met in the 2021 playoffs: Hawks won the series 4-3",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/atlanta-hawks.html",
+    "text": "Last met in the 2008 playoffs: Celtics won the series 4-2",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/boston-celtics.html",
     "kind": "playoffs",
-    "anchor": "Hawks"
+    "anchor": "Celtics"
    },
    {
-    "text": "Hawks lead the all-time series 192-180 (regular season); Hawks 9-1 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/atlanta-hawks.html",
+    "text": "Celtics lead the all-time series 235-130 (regular season); Pistons 5-5 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/boston-celtics.html",
     "kind": "series",
-    "anchor": "Hawks"
+    "anchor": "Celtics"
    }
   ],
-  "0022601203": [
+  "0022601204": [
    {
-    "text": "Kyrie Irving (DAL) needs 6 points to pass Bob McAdoo for 72nd all-time (18,782 now; averaging 20.5)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/kyrie-irving-202681.html",
+    "text": "Damian Lillard (POR) is 26 points from 23,000 career points, which would make him the 37th player to get there (22,974 now; averaging 20.9)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/damian-lillard-203081.html",
     "kind": "milestone",
-    "anchor": "Kyrie Irving"
+    "anchor": "Damian Lillard"
    },
    {
-    "text": "Victor Wembanyama brings 8 straight 20-point, 10-rebound games into tonight",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/victor-wembanyama-1641705.html",
-    "kind": "player_streak",
-    "anchor": "Victor Wembanyama"
+    "text": "Jrue Holiday (POR) needs 2 steals to pass Doug Christie for 44th all-time (1,554 now; averaging 1.2)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/jrue-holiday-201950.html",
+    "kind": "milestone",
+    "anchor": "Jrue Holiday"
    },
    {
-    "text": "Last met in the 2014 playoffs: Spurs won the series 4-3",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/san-antonio-spurs.html",
+    "text": "Jrue Holiday (POR) needs 9 points to pass Otis Thorpe for 97th all-time (17,591 now; averaging 13.8)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/jrue-holiday-201950.html",
+    "kind": "milestone",
+    "anchor": "Jrue Holiday"
+   },
+   {
+    "text": "Grizzlies have lost 3 straight",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/memphis-grizzlies.html",
+    "kind": "team_streak",
+    "anchor": "Grizzlies"
+   },
+   {
+    "text": "Last met in the 2015 playoffs: Grizzlies won the series 4-1",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/memphis-grizzlies.html",
     "kind": "playoffs",
-    "anchor": "Spurs"
+    "anchor": "Grizzlies"
    },
    {
-    "text": "Spurs lead the all-time series 122-87 (regular season); Mavericks 3-7 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/san-antonio-spurs.html",
+    "text": "Trail Blazers lead the all-time series 63-50 (regular season); Trail Blazers 6-4 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/portland-trail-blazers.html",
     "kind": "series",
-    "anchor": "Spurs"
-   },
-   {
-    "text": "Sergio de Larrea turns 21 today",
-    "url": "https://hoopsmatic.com/nba-born-died/born-on/december-4/",
-    "kind": "birthday",
-    "anchor": "Sergio de Larrea"
+    "anchor": "Trail Blazers"
    }
   ]
  }
