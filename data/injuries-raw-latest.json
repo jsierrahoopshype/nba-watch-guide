@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-04T21:32:58+00:00",
+ "fetched_at": "2026-12-05T03:51:50+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7753,
+ "row_count": 7770,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54451,6 +54451,130 @@
    "date": "2026-12-04",
    "prevStatus": "Out",
    "eta": "10-12 weeks"
+  },
+  {
+   "player": "Ebuka Okorie",
+   "status": "Questionable",
+   "injury": " Left Oblique Strain",
+   "date": "2026-12-04",
+   "prevStatus": "Out",
+   "eta": "3-4 weeks"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Out",
+   "injury": "Right Hamstring Strain / Left Ankle Sprain",
+   "date": "2026-10-24",
+   "prevStatus": "Out",
+   "eta": "7-8 weeks"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Left Foot Jones Fracture",
+   "date": "2026-12-04",
+   "prevStatus": "Out",
+   "eta": "10-12 weeks"
+  },
+  {
+   "player": "Ben Sheppard",
+   "status": "Out",
+   "injury": "Left Meniscus Tear",
+   "date": "2026-10-23",
+   "prevStatus": "Out",
+   "eta": "3-6 months"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Andre Drummond",
+   "status": "Out",
+   "injury": "Concussion",
+   "date": "2026-11-27",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Damian Lillard",
+   "status": "Out",
+   "injury": "Right Calf Injury Management",
+   "date": "2026-11-27",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Out",
+   "injury": "Gastrointestinal Illness",
+   "date": "2026-12-03",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Out",
+   "injury": "Right Patellofemoral Pain Syndrome",
+   "date": "2026-11-25",
+   "prevStatus": "Out",
+   "eta": "3-4 weeks"
+  },
+  {
+   "player": "Scottie Barnes",
+   "status": "Out",
+   "injury": "Right Elbow Contusion",
+   "date": "2026-12-02",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luguentz Dort",
+   "status": "Left Game",
+   "injury": "",
+   "date": "2026-12-04",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Luguentz Dort",
+   "status": "Left Game",
+   "injury": "Left Shoulder Contusion",
+   "date": "2026-12-04",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Questionable",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-04",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Questionable",
+   "injury": "Gastrointestinal Illness",
+   "date": "2026-12-04",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Available",
+   "injury": "Right Groin Strain",
+   "date": "2026-12-04",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-04",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Marcus Sasser",
+   "status": "Out",
+   "injury": "Left Tibialis Posterior Tendinopathy",
+   "date": "2026-12-04",
+   "prevStatus": "Doubtful"
   }
  ]
 }
