@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-05T03:51:50+00:00",
+ "fetched_at": "2026-12-06T09:32:23+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7770,
+ "row_count": 7795,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54575,6 +54575,184 @@
    "injury": "Left Tibialis Posterior Tendinopathy",
    "date": "2026-12-04",
    "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Ebuka Okorie",
+   "status": "Available",
+   "injury": " Left Oblique Strain",
+   "date": "2026-12-05",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Paolo Banchero",
+   "status": "Out",
+   "injury": "Right High Ankle Spain",
+   "date": "2026-10-24",
+   "prevStatus": "Out",
+   "eta": "4-6 weeks"
+  },
+  {
+   "player": "Paolo Banchero",
+   "status": "Out",
+   "injury": "Right High Ankle Sprain",
+   "date": "2026-10-24",
+   "prevStatus": "Out",
+   "eta": "4-6 weeks"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Available",
+   "injury": "Gastrointestinal Illness",
+   "date": "2026-12-05",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Green",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-02",
+   "prevStatus": "Out",
+   "eta": "10-15 days"
+  },
+  {
+   "player": "Deandre Ayton",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jarrett Allen",
+   "status": "Questionable",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Questionable",
+   "injury": "Right Hamstring Tightness",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Andre Drummond",
+   "status": "Available",
+   "injury": "Concussion",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karl-Anthony Towns",
+   "status": "Available",
+   "injury": "Right Achilles Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Rudy Gobert",
+   "status": "Available",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "status": "Questionable",
+   "injury": "Left Knee Hyperextension",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Fred VanVleet",
+   "status": "Available",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Available",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Brandon Ingram",
+   "status": "Available",
+   "injury": "Right Heel Injury Management",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "status": "Available",
+   "injury": "Right Rib Injury",
+   "date": "2026-12-05",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Questionable",
+   "injury": "Returnto Competition Reconditioning",
+   "date": "2026-12-05",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Questionable",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-05",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "status": "Probable",
+   "injury": "Left Ankle Tenosynovitis",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Left Game",
+   "injury": "",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Left Game",
+   "injury": "Left Groin Tightness",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Left Game",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-05",
+   "prevStatus": "Available"
   }
  ]
 }
