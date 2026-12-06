@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-06T18:37:07+00:00",
+ "fetched_at": "2026-12-06T21:23:09+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7798,
+ "row_count": 7815,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54774,6 +54774,127 @@
    "injury": "Illness",
    "date": "2026-12-06",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Norman Powell",
+   "status": "Doubtful",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-06",
+   "prevStatus": "Out",
+   "eta": "5-10 days"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Out",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Egor Demin",
+   "status": "Probable",
+   "injury": "Back Stiffness",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Isaiah Crawford",
+   "status": "Available",
+   "injury": "Left Knee Hyperextension",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Questionable",
+   "injury": "Left Toe Soreness",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-06",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Kasparas Jakucionis",
+   "status": "Available",
+   "injury": "Left Ankle Tenosynovitis",
+   "date": "2026-12-06",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jalen Green",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Available",
+   "injury": "Right Knee Tendinitis",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Probable",
+   "injury": "Left Achilles Soreness",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Scottie Barnes",
+   "status": "Available",
+   "injury": "Right Elbow Contusion",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "RJ Barrett",
+   "status": "Questionable",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-06",
+   "prevStatus": "Out",
+   "eta": "2-4 weeks"
+  },
+  {
+   "player": "Trayce Jackson-Davis",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "status": "Available",
+   "injury": "Left Shin / Tibia Contusion",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "status": "Available",
+   "injury": "Right Plantar Fasciitis - Injury Management",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
   }
  ]
 }
