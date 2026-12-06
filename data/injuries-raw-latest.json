@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-06T14:13:49+00:00",
+ "fetched_at": "2026-12-06T18:37:07+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7795,
+ "row_count": 7798,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54752,6 +54752,27 @@
    "status": "Left Game",
    "injury": "Right Ankle Sprain",
    "date": "2026-12-05",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Deandre Ayton",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-06",
    "prevStatus": "Available"
   }
  ]
