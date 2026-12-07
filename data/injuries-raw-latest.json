@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-06T21:23:09+00:00",
+ "fetched_at": "2026-12-07T03:50:29+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7815,
+ "row_count": 7826,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -54895,6 +54895,85 @@
    "injury": "Right Plantar Fasciitis - Injury Management",
    "date": "2026-12-06",
    "prevStatus": "Out"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Johnny Furphy",
+   "status": "Out",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-02-08",
+   "prevStatus": "Out",
+   "eta": "12 months"
+  },
+  {
+   "player": "Dennis Schroeder",
+   "status": "Available",
+   "injury": "Left Hamstring Strain",
+   "date": "2026-12-06",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Coby White",
+   "status": "Questionable",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jarrett Allen",
+   "status": "Available",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-06",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Questionable",
+   "injury": "Right Oblique Tear",
+   "date": "2026-12-06",
+   "prevStatus": "Out",
+   "eta": "2-3 weeks"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Out",
+   "injury": "Left Knee Effusion / Swelling",
+   "date": "2026-12-06",
+   "prevStatus": "Available"
   }
  ]
 }
