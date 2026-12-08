@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-07T23:40:14+00:00",
+ "fetched_at": "2026-12-08T03:03:19+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7841,
+ "row_count": 7851,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55084,6 +55084,77 @@
    "date": "2026-12-07",
    "prevStatus": "Doubtful",
    "eta": "2-4 weeks"
+  },
+  {
+   "player": "Coby White",
+   "status": "Available",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Doubtful",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Cedric Coward",
+   "status": "Questionable",
+   "injury": "Right Calf Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jerami Grant",
+   "status": "Questionable",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-07",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Ty Jerome",
+   "status": "Questionable",
+   "injury": "Right Hamstring Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Scotty Pippen Jr",
+   "status": "Questionable",
+   "injury": "Lumbar Disc Herniation",
+   "date": "2026-12-07",
+   "prevStatus": "Out",
+   "eta": "3-4 weeks"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Available",
+   "injury": "Right Oblique Tear",
+   "date": "2026-12-07",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Klay Thompson",
+   "status": "Left Game",
+   "injury": "Left Ankle Soreness",
+   "date": "2026-12-07",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Klay Thompson",
+   "status": "Left Game",
+   "injury": "Left Ankle Injury",
+   "date": "2026-12-07",
+   "prevStatus": "Available"
   }
  ]
 }
