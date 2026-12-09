@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-08T21:49:51+00:00",
+ "fetched_at": "2026-12-09T07:11:46+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7854,
+ "row_count": 7861,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55176,6 +55176,57 @@
    "injury": "Personal Reasons",
    "date": "2026-12-08",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Jerami Grant",
+   "status": "Out",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-08",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Cedric Coward",
+   "status": "Available",
+   "injury": "Right Calf Soreness",
+   "date": "2026-12-08",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Scotty Pippen Jr",
+   "status": "Available",
+   "injury": "Lumbar Disc Herniation",
+   "date": "2026-12-08",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Quenton Jackson",
+   "status": "Out",
+   "injury": "Left 5th Metatarsal Fracture (Jones Fracture)",
+   "date": "2026-12-04",
+   "prevStatus": "Out",
+   "eta": "10-12 weeks"
+  },
+  {
+   "player": "Ben Sheppard",
+   "status": "Out",
+   "injury": "Left Meniscus Surgery",
+   "date": "2026-10-23",
+   "prevStatus": "Out",
+   "eta": "3-6 months"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Left Game",
+   "injury": "Left Hip External Rotator Strain",
+   "date": "2026-12-08",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Left Game",
+   "injury": "Right Ankle Injury",
+   "date": "2026-12-08",
+   "prevStatus": "Left Game"
   }
  ]
 }
