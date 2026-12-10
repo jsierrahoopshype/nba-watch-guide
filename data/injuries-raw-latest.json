@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-09T18:44:18+00:00",
+ "fetched_at": "2026-12-10T00:40:50+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7862,
+ "row_count": 7885,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55235,6 +55235,169 @@
    "date": "2026-12-04",
    "prevStatus": "Out",
    "eta": "3-4 months"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Probable",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Norman Powell",
+   "status": "Available",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Evan Mobley",
+   "status": "Probable",
+   "injury": "Left Great Toe Sprain",
+   "date": "2026-12-09",
+   "prevStatus": "Out",
+   "eta": "15-20 days"
+  },
+  {
+   "player": "Norchad Omier",
+   "status": "Available",
+   "injury": "Left Foot Torn Plantar Fascia",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Craig Porter",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-09",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Out",
+   "injury": "Left Groin Tightness",
+   "date": "2026-12-09",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-09",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Questionable",
+   "injury": "Left Knee Effusion / Swelling",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Questionable",
+   "injury": "Left Toe Soreness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Klay Thompson",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-09",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Probable",
+   "injury": "Left Achilles Soreness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Doubtful",
+   "injury": "Right Hamstring Tightness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Adem Bona",
+   "status": "Probable",
+   "injury": "Cervical Spine Soreness",
+   "date": "2026-12-09",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dean Wade",
+   "status": "Out",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-11-27",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Out",
+   "injury": "Left Groin Tightness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Deandre Ayton",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Walter Clayton",
+   "status": "Questionable",
+   "injury": "Left Knee Sprain",
+   "date": "2026-12-09",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Available",
+   "injury": "Right Thumb Splint",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Marcus Sasser",
+   "status": "Available",
+   "injury": "Left Tibialis Posterior Tendinopathy",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "PJ Washington",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-09",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "RJ Barrett",
+   "status": "Questionable",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-09",
+   "prevStatus": "Out",
+   "eta": "2-4 weeks"
   }
  ]
 }
