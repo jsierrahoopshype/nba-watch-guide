@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-10T10:52:21+00:00",
+ "fetched_at": "2026-12-10T16:01:25+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7885,
+ "row_count": 7893,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55398,6 +55398,63 @@
    "date": "2026-12-09",
    "prevStatus": "Out",
    "eta": "2-4 weeks"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Questionable",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-10",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Out",
+   "injury": "Right Calf Contusion",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Adou Thiero",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joan Beringer",
+   "status": "Questionable",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaden McDaniels",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Questionable",
+   "injury": "Left Knee Contusion / Bone Bruise",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Available",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-10",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Lauri Markkanen",
+   "status": "Questionable",
+   "injury": "Right Hand Fracture",
+   "date": "2026-12-10",
+   "prevStatus": "Out",
+   "eta": "4-6 weeks"
   }
  ]
 }
