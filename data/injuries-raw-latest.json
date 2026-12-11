@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-11T17:13:31+00:00",
+ "fetched_at": "2026-12-11T21:45:35+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7928,
+ "row_count": 7936,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55701,6 +55701,62 @@
    "injury": "Right Neck Stiffness / Soreness",
    "date": "2026-12-10",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Craig Porter",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Charles Bassey",
+   "status": "Questionable",
+   "injury": "Left Quadriceps Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Questionable",
+   "injury": "Right Neck Stiffness / Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Questionable",
+   "injury": "Right Low Back Tightness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Gary Trent Jr",
+   "status": "Questionable",
+   "injury": "Left Adductor Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Out",
+   "injury": "Right Adductor Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Felix Okpara",
+   "status": "Available",
+   "injury": "League Suspension",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
   }
  ]
 }
