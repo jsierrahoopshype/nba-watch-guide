@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-10T20:38:28+00:00",
+ "fetched_at": "2026-12-11T03:06:36+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7906,
+ "row_count": 7927,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55547,6 +55547,153 @@
    "injury": "Left Knee Contusion / Bone Bruise",
    "date": "2026-12-10",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gary Trent Jr",
+   "status": "Out",
+   "injury": "Left Adductor Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness",
+   "date": "2026-12-10",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Questionable",
+   "injury": "Cervical Thoracic Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Adem Bona",
+   "status": "Available",
+   "injury": "Cervical Spine Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "AJ Dybantsa",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Probable",
+   "injury": "Left Toe Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "DeAndre Jordan",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Out",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Out",
+   "injury": "Left Achilles Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "RJ Barrett",
+   "status": "Available",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Evan Mobley",
+   "status": "Available",
+   "injury": "Left Great Toe Sprain",
+   "date": "2026-12-10",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Walter Clayton",
+   "status": "Available",
+   "injury": "Left Knee Sprain",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "PJ Washington",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Giannis Antetokounmpo",
+   "status": "Available",
+   "injury": "Left Toe Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Out",
+   "injury": "Cervical Thoracic Soreness",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Available",
+   "injury": "Left Knee Effusion / Swelling",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Lauri Markkanen",
+   "status": "Available",
+   "injury": "Right Hand Fracture",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Out",
+   "injury": "Right Low Back Spasms",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-10",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Grant Nelson",
+   "status": "Left Game",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-10",
+   "prevStatus": "Available"
   }
  ]
 }
