@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-12T16:09:15+00:00",
+ "fetched_at": "2026-12-12T20:28:20+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7955,
+ "row_count": 7964,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55890,6 +55890,69 @@
    "status": "Left Game",
    "injury": "Right Hamstring Injury",
    "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Out",
+   "injury": "Left Groin Tightness",
+   "date": "2026-12-09",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Dean Wade",
+   "status": "Out",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-11-27",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Deandre Ayton",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Out",
+   "injury": "Right Shoulder Impingement",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Probable",
+   "injury": "Right Low Back Tightness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Questionable",
+   "injury": "Left Wrist Contusion",
+   "date": "2026-12-12",
    "prevStatus": "Available"
   }
  ]
