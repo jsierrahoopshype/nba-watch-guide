@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-11T21:45:35+00:00",
+ "fetched_at": "2026-12-12T03:06:19+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7936,
+ "row_count": 7955,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55757,6 +55757,140 @@
    "injury": "League Suspension",
    "date": "2026-12-11",
    "prevStatus": "Out"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Questionable",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Miles McBride",
+   "status": "Out",
+   "injury": "Left Athletic Pubalgia",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jerami Grant",
+   "status": "Available",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karim Lopez",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Alex Morales",
+   "status": "Questionable",
+   "injury": "Left Thumb Sprain",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joan Beringer",
+   "status": "Questionable",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaylen Clark",
+   "status": "Questionable",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out",
+   "eta": "2-3 weeks"
+  },
+  {
+   "player": "Sviatoslav Mykhailiuk",
+   "status": "Questionable",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Doubtful",
+   "injury": "Cervical Thoracic Soreness",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Available",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-11",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Available",
+   "injury": "Left Knee Contusion",
+   "date": "2026-12-11",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Yang Hansen",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Damian Lillard",
+   "status": "Doubtful",
+   "injury": "Right Calf Injury Management",
+   "date": "2026-12-11",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-05",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "status": "Left Game",
+   "injury": "Right Shin Contusion",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "status": "Left Game",
+   "injury": "Right Hamstring Injury",
+   "date": "2026-12-11",
+   "prevStatus": "Available"
   }
  ]
 }
