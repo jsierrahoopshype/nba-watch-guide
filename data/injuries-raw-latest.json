@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-13T01:53:14+00:00",
+ "fetched_at": "2026-12-13T05:19:16+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8001,
+ "row_count": 8008,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -56215,6 +56215,55 @@
    "injury": "Right Calf Injury Management",
    "date": "2026-12-12",
    "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Sviatoslav Mykhailiuk",
+   "status": "Available",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Franz Wagner",
+   "status": "Left Game",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jalen Johnson",
+   "status": "Left Game",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jalen Johnson",
+   "status": "Left Game",
+   "injury": "Left Ankle Injury",
+   "date": "2026-12-12",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Available",
+   "injury": "Trade Pending",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jordan Poole",
+   "status": "Available",
+   "injury": "Trade Pending",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
   }
  ]
 }
