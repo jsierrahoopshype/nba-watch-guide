@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-12T20:28:20+00:00",
+ "fetched_at": "2026-12-13T01:53:14+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 7964,
+ "row_count": 8001,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -55954,6 +55954,267 @@
    "injury": "Left Wrist Contusion",
    "date": "2026-12-12",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Leonard Miller",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Norman Powell",
+   "status": "Out",
+   "injury": "Right Hamstring Injury Management",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Paul George",
+   "status": "Questionable",
+   "injury": "Rest",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Neemias Queta",
+   "status": "Questionable",
+   "injury": "Rest",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Gary Trent Jr",
+   "status": "Out",
+   "injury": "Left Adductor Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Questionable",
+   "injury": "Trade Pending",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grant Nelson",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Jordan Poole",
+   "status": "Questionable",
+   "injury": "Trade Pending",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "status": "Questionable",
+   "injury": "Right Calf Tightness / Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "status": "Questionable",
+   "injury": "Left Shin / Tibia Contusion",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Deandre Ayton",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Questionable",
+   "injury": "Left Hip Contusion",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Luke Kornet",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tobias Harris",
+   "status": "Questionable",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-12",
+   "prevStatus": "Out",
+   "eta": "Day-to-Day"
+  },
+  {
+   "player": "Dylan Harper",
+   "status": "Questionable",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Aaron Fox",
+   "status": "Out",
+   "injury": "Right Hamstring Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Craig Porter",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Meleek Thomas",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Out",
+   "injury": "Left Wrist Contusion",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jaylin Williams",
+   "status": "Available",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Morales",
+   "status": "Out",
+   "injury": "Left Thumb Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Available",
+   "injury": "Right Low Back Tightness",
+   "date": "2026-12-12",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable",
+   "eta": "2-3 weeks"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Available",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Charles Bassey",
+   "status": "Available",
+   "injury": "Left Quadriceps Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Questionable",
+   "injury": "Left Achilles Tendinitis",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joan Beringer",
+   "status": "Out",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Out",
+   "injury": "Cervical Thoracic Soreness",
+   "date": "2026-12-12",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Available",
+   "injury": "Right Patellofemoral Pain Syndrome",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Keegan Murray",
+   "status": "Questionable",
+   "injury": "Left Ankle Injury Management",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Out",
+   "injury": "Right Patellofemoral Pain Syndrome",
+   "date": "2026-12-12",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Out",
+   "injury": "Right Patellofemoral Pain Syndrome",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zach LaVine",
+   "status": "Available",
+   "injury": "Right Patellofemoral Pain Syndrome",
+   "date": "2026-12-12",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Yang Hansen",
+   "status": "Left Game",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Yang Hansen",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-12",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Damian Lillard",
+   "status": "Out",
+   "injury": "Right Calf Injury Management",
+   "date": "2026-12-12",
+   "prevStatus": "Doubtful"
   }
  ]
 }
