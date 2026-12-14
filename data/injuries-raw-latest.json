@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-14T01:39:08+00:00",
+ "fetched_at": "2026-12-14T04:28:56+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8042,
+ "row_count": 8044,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -56507,6 +56507,20 @@
    "date": "2026-12-13",
    "prevStatus": "Out",
    "eta": "6-8 weeks"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Out",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-13",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Out",
+   "injury": "Left Achilles Tendinitis",
+   "date": "2026-12-13",
+   "prevStatus": "Probable"
   }
  ]
 }
