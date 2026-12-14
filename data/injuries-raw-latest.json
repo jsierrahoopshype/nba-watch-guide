@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-14T16:26:17+00:00",
+ "fetched_at": "2026-12-14T22:00:54+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8045,
+ "row_count": 8067,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -56528,6 +56528,162 @@
    "injury": "Left Wrist Soreness",
    "date": "2026-12-13",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Andre Drummond",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Leonard Miller",
+   "status": "Doubtful",
+   "injury": "Illness",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-14",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Probable",
+   "injury": "Left Hip Soreness / Tightness",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jayson Tatum",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "RJ Barrett",
+   "status": "Out",
+   "injury": "Right Hamstring Injury Management",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "status": "Questionable",
+   "injury": "Left Shin / Tibia Contusion",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Neemias Queta",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Paul George",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Trey Murphy",
+   "status": "Out",
+   "injury": "Bilateral Patellar Tendinopathy Injury Management",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grant Nelson",
+   "status": "Available",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Norman Powell",
+   "status": "Available",
+   "injury": "Right Hamstring Injury Management",
+   "date": "2026-12-14",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Doubtful",
+   "injury": "Right Hamstring Strain / Left Ankle Sprain",
+   "date": "2026-12-14",
+   "prevStatus": "Out",
+   "eta": "7-8 weeks"
+  },
+  {
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-14",
+   "prevStatus": "Questionable",
+   "eta": "2-3 weeks"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Out",
+   "injury": "Left Wrist Contusion",
+   "date": "2026-12-14",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Moussa Cisse",
+   "status": "Probable",
+   "injury": "Right Shoulder Sprain",
+   "date": "2026-12-14",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Alperen Sengun",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Fred VanVleet",
+   "status": "Out",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaime Jaquez",
+   "status": "Out",
+   "injury": "Left Ankle Inflammation",
+   "date": "2026-12-14",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Gary Trent Jr",
+   "status": "Available",
+   "injury": "Left Adductor Injury Management",
+   "date": "2026-12-14",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Out",
+   "injury": "Right Adductor Soreness",
+   "date": "2026-12-14",
+   "prevStatus": "Questionable"
   }
  ]
 }
