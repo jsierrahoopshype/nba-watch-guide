@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-15T16:17:31+00:00",
+ "fetched_at": "2026-12-15T20:57:11+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8098,
+ "row_count": 8106,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -56903,6 +56903,64 @@
    "injury": "Left Knee Sprain",
    "date": "2026-12-14",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Darryn Peterson",
+   "status": "Left Game",
+   "injury": "Right Groin Strain",
+   "date": "2026-12-14",
+   "prevStatus": "Left Game",
+   "eta": "1-2 weeks"
+  },
+  {
+   "player": "Darryn Peterson",
+   "status": "Out",
+   "injury": "Right Groin Strain",
+   "date": "2026-12-15",
+   "prevStatus": "Left Game",
+   "eta": "1-2 weeks"
+  },
+  {
+   "player": "Evan Mobley",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-15",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Payton Pritchard",
+   "status": "Probable",
+   "injury": "Personal Reasons",
+   "date": "2026-12-15",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-15",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jayson Tatum",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-15",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Derrick White",
+   "status": "Doubtful",
+   "injury": "Rest",
+   "date": "2026-12-15",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Leonard Miller",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-15",
+   "prevStatus": "Out"
   }
  ]
 }
