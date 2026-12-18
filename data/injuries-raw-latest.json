@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-17T18:31:40+00:00",
+ "fetched_at": "2026-12-18T01:48:51+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8201,
+ "row_count": 8255,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -57630,6 +57630,384 @@
    "injury": "Low Back Pain",
    "date": "2026-12-16",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Probable",
+   "injury": "Left Neck Stiffness / Soreness",
+   "date": "2026-12-17",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Kyrie Irving",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Sergio De Larrea",
+   "status": "Doubtful",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tyrese Haliburton",
+   "status": "Out",
+   "injury": "“Left Hamstring Tightness / Soreness",
+   "date": "2026-12-17",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Questionable",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Labaron Philon",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jabari Walker",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kris Dunn",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Derrick Jones",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Bryce McGowens",
+   "status": "Questionable",
+   "injury": "Flu - Like Symptoms",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Moritz Wagner",
+   "status": "Probable",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Scottie Barnes",
+   "status": "Out",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jamison Battle",
+   "status": "Questionable",
+   "injury": "Low Back Tightness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Collin Murray-Boyles",
+   "status": "Questionable",
+   "injury": "Left Shin / Tibia Contusion",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Questionable",
+   "injury": "Right Elbow Inflammation / Soreness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Questionable",
+   "injury": "Left Abdominal Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Questionable",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Payton Pritchard",
+   "status": "Questionable",
+   "injury": "Personal Reasons",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Baylor Scheierman",
+   "status": "Questionable",
+   "injury": "Rest",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Derrick White",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Doubtful",
+   "injury": "Left Adductor Strain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Joe",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Doubtful",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Aaron Gordon",
+   "status": "Out",
+   "injury": "Not With Team",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Available",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zeke Nnaji",
+   "status": "Out",
+   "injury": "Not With Team",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Coby White",
+   "status": "Out",
+   "injury": "Left Calf Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Sergio De Larrea",
+   "status": "Out",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Steven Adams",
+   "status": "Questionable",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Questionable",
+   "injury": "Right Calf Contusion",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Quinten Post",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nate Ament",
+   "status": "Doubtful",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Probable",
+   "injury": "Right Adductor Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Bones Hyland",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Questionable",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Questionable",
+   "injury": "Left Wrist Contusion",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Caruso",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "status": "Available",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Labaron Philon",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jabari Walker",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Questionable",
+   "injury": "Cervical Thoracic Sprain",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Out",
+   "injury": "Left Shoulder Strain",
+   "date": "2026-12-17",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Keegan Murray",
+   "status": "Out",
+   "injury": "Left Ankle Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tobias Harris",
+   "status": "Available",
+   "injury": "Left Calf Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luke Kornet",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaylen Brown",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dean Wade",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-17",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Paul George",
+   "status": "Available",
+   "injury": "Left Knee Stiffness",
+   "date": "2026-12-17",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Mohamed Diawara",
+   "status": "Out",
+   "injury": "Left Calf Injury",
+   "date": "2026-12-15",
+   "prevStatus": "Out"
   }
  ]
 }
