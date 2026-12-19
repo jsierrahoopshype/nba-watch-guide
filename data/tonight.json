@@ -1,0 +1,801 @@
+{
+ "updated_at": "2026-12-19T05:30:21-05:00",
+ "as_of": "2026-12-18",
+ "source_id": "hoopsmatic-depth-charts-injuries",
+ "date_et": "2026-12-19",
+ "has_games_today": true,
+ "has_injury_data": true,
+ "games": [
+  {
+   "game_id": "0022600396",
+   "home": "CHA",
+   "away": "POR",
+   "tipoff_utc": "2026-12-19T23:00:00+00:00",
+   "tipoff_et": "2026-12-19T18:00:00-05:00",
+   "channels": [
+    "WAXN/DAZN-CHA"
+   ],
+   "players": [
+    {
+     "player": "Damian Lillard",
+     "status": "Out",
+     "injury": "Right Calf Injury Management",
+     "date": "2026-12-16",
+     "team": "POR"
+    },
+    {
+     "player": "Shaedon Sharpe",
+     "status": "Out",
+     "injury": "Right Meniscus Surgery",
+     "date": "2026-10-21",
+     "team": "POR"
+    },
+    {
+     "player": "Vit Krejci",
+     "status": "Out",
+     "injury": "Left Ankle Fracture",
+     "date": "2026-11-05",
+     "team": "POR"
+    },
+    {
+     "player": "Jrue Holiday",
+     "status": "Questionable",
+     "injury": "Left Shoulder Strain",
+     "date": "2026-12-18",
+     "team": "POR"
+    },
+    {
+     "player": "Yang Hansen",
+     "status": "Questionable",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-12-18",
+     "team": "POR"
+    },
+    {
+     "player": "Branden Carlson",
+     "status": "Available",
+     "injury": "Concussion Protocol",
+     "date": "2026-10-27",
+     "team": "POR"
+    },
+    {
+     "player": "Chris Youngblood",
+     "status": "Available",
+     "injury": "Right Heel Contusion / Bone Bruise",
+     "date": "2026-12-03",
+     "team": "POR"
+    },
+    {
+     "player": "Deni Avdija",
+     "status": "Available",
+     "injury": "Right Quadriceps Contusion",
+     "date": "2026-12-01",
+     "team": "POR"
+    },
+    {
+     "player": "Ja Morant",
+     "status": "Available",
+     "injury": "Left Hamstring Strain",
+     "date": "2026-11-30",
+     "team": "POR"
+    },
+    {
+     "player": "Jayson Kent",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-11-10",
+     "team": "POR"
+    },
+    {
+     "player": "Robert Williams",
+     "status": "Available",
+     "injury": "Gastrointestinal Illness",
+     "date": "2026-12-05",
+     "team": "POR"
+    },
+    {
+     "player": "Scoot Henderson",
+     "status": "Available",
+     "injury": "Left Ankle Soreness",
+     "date": "2026-10-27",
+     "team": "POR"
+    },
+    {
+     "player": "Toumani Camara",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-16",
+     "team": "POR"
+    },
+    {
+     "player": "Coby White",
+     "status": "Out",
+     "injury": "Left Calf Injury Management",
+     "date": "2026-12-17",
+     "team": "CHA"
+    },
+    {
+     "player": "Kon Knueppel",
+     "status": "Out",
+     "injury": "Left Hamstring Strain",
+     "date": "2026-11-05",
+     "team": "CHA"
+    },
+    {
+     "player": "Brandon Miller",
+     "status": "Available",
+     "injury": "Right Knee Contusion / Bone Bruise",
+     "date": "2026-11-23",
+     "team": "CHA"
+    },
+    {
+     "player": "Christian Anderson",
+     "status": "Available",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-10-24",
+     "team": "CHA"
+    },
+    {
+     "player": "Dennis Schroeder",
+     "status": "Available",
+     "injury": "Left Hamstring Strain",
+     "date": "2026-12-06",
+     "team": "CHA"
+    },
+    {
+     "player": "Grant Williams",
+     "status": "Available",
+     "injury": "Right Hamstring Injury Management",
+     "date": "2026-11-24",
+     "team": "CHA"
+    },
+    {
+     "player": "Grayson Allen",
+     "status": "Available",
+     "injury": "Concussion Protocol",
+     "date": "2026-11-30",
+     "team": "CHA"
+    },
+    {
+     "player": "Kylan Boswell",
+     "status": "Available",
+     "injury": "Right Knee Surgery",
+     "date": "2026-10-25",
+     "team": "CHA"
+    },
+    {
+     "player": "Moussa Diabate",
+     "status": "Available",
+     "injury": "Right Quadriceps Tendinopathy",
+     "date": "2026-11-12",
+     "team": "CHA"
+    },
+    {
+     "player": "Naz Reid",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-10-26",
+     "team": "CHA"
+    },
+    {
+     "player": "Ryan Kalkbrenner",
+     "status": "Available",
+     "injury": "Left Hip Soreness / Tightness",
+     "date": "2026-11-28",
+     "team": "CHA"
+    },
+    {
+     "player": "Sion James",
+     "status": "Available",
+     "injury": "Left Thigh Soreness",
+     "date": "2026-11-25",
+     "team": "CHA"
+    }
+   ]
+  },
+  {
+   "game_id": "0022600397",
+   "home": "ATL",
+   "away": "ORL",
+   "tipoff_utc": "2026-12-20T00:00:00+00:00",
+   "tipoff_et": "2026-12-19T19:00:00-05:00",
+   "channels": [
+    "WANF/WPCH.2/Prime-ATL"
+   ],
+   "players": [
+    {
+     "player": "Franz Wagner",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-12-13",
+     "team": "ORL"
+    },
+    {
+     "player": "Izaiyah Nelson",
+     "status": "Out",
+     "injury": "Left Ankle Fracture",
+     "date": "2026-07-30",
+     "team": "ORL"
+    },
+    {
+     "player": "Jonathan Isaac",
+     "status": "Out",
+     "injury": "Left Knee Injury Management",
+     "date": "2026-10-21",
+     "team": "ORL"
+    },
+    {
+     "player": "Noah Penda",
+     "status": "Out",
+     "injury": "Right Partiallytorn hamstring",
+     "date": "2026-10-17",
+     "team": "ORL"
+    },
+    {
+     "player": "Paolo Banchero",
+     "status": "Out",
+     "injury": "Right High Ankle Sprain",
+     "date": "2026-10-24",
+     "team": "ORL"
+    },
+    {
+     "player": "Wendell Carter Jr",
+     "status": "Out",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-12-18",
+     "team": "ORL"
+    },
+    {
+     "player": "Alex Morales",
+     "status": "Available",
+     "injury": "Left Thumb Sprain",
+     "date": "2026-12-13",
+     "team": "ORL"
+    },
+    {
+     "player": "Anthony Black",
+     "status": "Available",
+     "injury": "Back Soreness",
+     "date": "2026-11-30",
+     "team": "ORL"
+    },
+    {
+     "player": "Colin Castleton",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-10-31",
+     "team": "ORL"
+    },
+    {
+     "player": "Desmond Bane",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-11-09",
+     "team": "ORL"
+    },
+    {
+     "player": "Jalen Suggs",
+     "status": "Available",
+     "injury": "Right Knee Contusion / Bone Bruise",
+     "date": "2026-11-13",
+     "team": "ORL"
+    },
+    {
+     "player": "Jamal Cain",
+     "status": "Available",
+     "injury": "Left Shoulder Contusion",
+     "date": "2026-11-13",
+     "team": "ORL"
+    },
+    {
+     "player": "Kevin Porter",
+     "status": "Available",
+     "injury": "Returnto Competition Reconditioning",
+     "date": "2026-12-01",
+     "team": "ORL"
+    },
+    {
+     "player": "Tristan Da Silva",
+     "status": "Available",
+     "injury": "Left Calf Strain",
+     "date": "2026-11-13",
+     "team": "ORL"
+    },
+    {
+     "player": "Aaron Wiggins",
+     "status": "Out",
+     "injury": "Left Achilles Tendinitis / Tendinopathy",
+     "date": "2026-12-18",
+     "team": "ATL"
+    },
+    {
+     "player": "Asa Newell",
+     "status": "Out",
+     "injury": "Left Great Toe Surgery",
+     "date": "2026-11-05",
+     "team": "ATL"
+    },
+    {
+     "player": "CJ McCollum",
+     "status": "Out",
+     "injury": "Left Calf Strain",
+     "date": "2026-11-17",
+     "team": "ATL"
+    },
+    {
+     "player": "Henri Veesaar",
+     "status": "Out",
+     "injury": "Right ACL Repair / Surgery",
+     "date": "2026-09-21",
+     "team": "ATL"
+    },
+    {
+     "player": "Jalen Johnson",
+     "status": "Out",
+     "injury": "Right Ankle Sprain",
+     "date": "2026-12-13",
+     "team": "ATL"
+    },
+    {
+     "player": "Mouhamed Gueye",
+     "status": "Out",
+     "injury": "",
+     "date": "2026-07-30",
+     "team": "ATL"
+    },
+    {
+     "player": "Jock Landale",
+     "status": "Available",
+     "injury": "Right Great Toe Sprain",
+     "date": "2026-12-02",
+     "team": "ATL"
+    },
+    {
+     "player": "Kingston Flemings",
+     "status": "Available",
+     "injury": "Lumbar Strain",
+     "date": "2026-11-22",
+     "team": "ATL"
+    },
+    {
+     "player": "Luguentz Dort",
+     "status": "Available",
+     "injury": "Left Shoulder AC Joint Sprain",
+     "date": "2026-12-14",
+     "team": "ATL"
+    },
+    {
+     "player": "Nickeil Alexander-Walker",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-01",
+     "team": "ATL"
+    }
+   ]
+  },
+  {
+   "game_id": "0022600398",
+   "home": "DAL",
+   "away": "CHI",
+   "tipoff_utc": "2026-12-20T01:00:00+00:00",
+   "tipoff_et": "2026-12-19T20:00:00-05:00",
+   "channels": [
+    "KFAA"
+   ],
+   "players": [
+    {
+     "player": "Caleb Wilson",
+     "status": "Out",
+     "injury": "Right Metacarpal Fracture",
+     "date": "2026-11-14",
+     "team": "CHI"
+    },
+    {
+     "player": "Nicolas Claxton",
+     "status": "Out",
+     "injury": "Rest",
+     "date": "2026-12-13",
+     "team": "CHI"
+    },
+    {
+     "player": "Noa Essengue",
+     "status": "Out",
+     "injury": "Left Neck Stiffness / Soreness",
+     "date": "2026-12-18",
+     "team": "CHI"
+    },
+    {
+     "player": "Dailyn Swain",
+     "status": "Available",
+     "injury": "Right Disc Irritation",
+     "date": "2026-11-14",
+     "team": "CHI"
+    },
+    {
+     "player": "Isaac Okoro",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-07-30",
+     "team": "CHI"
+    },
+    {
+     "player": "Jalen Smith",
+     "status": "Available",
+     "injury": "Gastrointestinal Illness",
+     "date": "2026-11-30",
+     "team": "CHI"
+    },
+    {
+     "player": "Jordan Hawkins",
+     "status": "Available",
+     "injury": "Gastrointestinal Illness",
+     "date": "2026-10-23",
+     "team": "CHI"
+    },
+    {
+     "player": "Josh Giddey",
+     "status": "Available",
+     "injury": "Right Hamstring Tightness / Soreness",
+     "date": "2026-12-10",
+     "team": "CHI"
+    },
+    {
+     "player": "Leonard Miller",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-16",
+     "team": "CHI"
+    },
+    {
+     "player": "Matas Buzelis",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-07-30",
+     "team": "CHI"
+    },
+    {
+     "player": "Norman Powell",
+     "status": "Available",
+     "injury": "Right Hamstring Injury Management",
+     "date": "2026-12-14",
+     "team": "CHI"
+    },
+    {
+     "player": "Patrick Williams",
+     "status": "Available",
+     "injury": "Left Thumb Sprain",
+     "date": "2026-11-22",
+     "team": "CHI"
+    },
+    {
+     "player": "Tobe Awaka",
+     "status": "Available",
+     "injury": "Low Back Tightness",
+     "date": "2026-11-22",
+     "team": "CHI"
+    },
+    {
+     "player": "Zach Collins",
+     "status": "Available",
+     "injury": "Respiratory Illness",
+     "date": "2026-11-11",
+     "team": "CHI"
+    },
+    {
+     "player": "Dereck Lively",
+     "status": "Out",
+     "injury": "Right Foot Surgery",
+     "date": "2026-10-21",
+     "team": "DAL"
+    },
+    {
+     "player": "Jett Howard",
+     "status": "Out",
+     "injury": "Right Knee Sprain",
+     "date": "2026-12-16",
+     "team": "DAL"
+    },
+    {
+     "player": "Kyrie Irving",
+     "status": "Out",
+     "injury": "Left Knee Injury Management",
+     "date": "2026-12-17",
+     "team": "DAL"
+    },
+    {
+     "player": "PJ Washington",
+     "status": "Out",
+     "injury": "Left Fourth Finger Sprain",
+     "date": "2026-12-16",
+     "team": "DAL"
+    },
+    {
+     "player": "Tarik Biberovic",
+     "status": "Doubtful",
+     "injury": "Right Heel Bursitis",
+     "date": "2026-12-18",
+     "team": "DAL"
+    },
+    {
+     "player": "Sergio De Larrea",
+     "status": "Questionable",
+     "injury": "Right Knee Sprain",
+     "date": "2026-12-18",
+     "team": "DAL"
+    },
+    {
+     "player": "Caleb Martin",
+     "status": "Available",
+     "injury": "Right Thumb Splint",
+     "date": "2026-12-09",
+     "team": "DAL"
+    },
+    {
+     "player": "Cooper Flagg",
+     "status": "Available",
+     "injury": "Left Shoulder Sprain",
+     "date": "2026-10-26",
+     "team": "DAL"
+    },
+    {
+     "player": "Daniel Gafford",
+     "status": "Available",
+     "injury": "Right Shoulder Stinger",
+     "date": "2026-11-30",
+     "team": "DAL"
+    },
+    {
+     "player": "Marcus Sasser",
+     "status": "Available",
+     "injury": "Left Tibialis Posterior Tendinopathy",
+     "date": "2026-12-09",
+     "team": "DAL"
+    },
+    {
+     "player": "Max Christie",
+     "status": "Available",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-11-18",
+     "team": "DAL"
+    },
+    {
+     "player": "Morez Johnson",
+     "status": "Available",
+     "injury": "Left Shin / Tibia Contusion",
+     "date": "2026-11-15",
+     "team": "DAL"
+    },
+    {
+     "player": "Moussa Cisse",
+     "status": "Available",
+     "injury": "Right Shoulder Sprain",
+     "date": "2026-12-14",
+     "team": "DAL"
+    },
+    {
+     "player": "Naji Marshall",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-10-30",
+     "team": "DAL"
+    },
+    {
+     "player": "Santiago Aldama",
+     "status": "Available",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-11-18",
+     "team": "DAL"
+    },
+    {
+     "player": "Tobi Lawal",
+     "status": "Available",
+     "injury": "Left Ankle Sprain",
+     "date": "2026-12-18",
+     "team": "DAL"
+    },
+    {
+     "player": "Walter Clayton",
+     "status": "Available",
+     "injury": "Left Knee Sprain",
+     "date": "2026-12-10",
+     "team": "DAL"
+    },
+    {
+     "player": "Zaccharie Risacher",
+     "status": "Available",
+     "injury": "Right Hip Soreness",
+     "date": "2026-10-24",
+     "team": "DAL"
+    }
+   ]
+  },
+  {
+   "game_id": "0022600399",
+   "home": "DEN",
+   "away": "LAL",
+   "tipoff_utc": "2026-12-20T02:00:00+00:00",
+   "tipoff_et": "2026-12-19T21:00:00-05:00",
+   "channels": [
+    "NBA TV",
+    "ALT/KTVD/ALT+"
+   ],
+   "players": [
+    {
+     "player": "Bronny James",
+     "status": "Out",
+     "injury": "Illness",
+     "date": "2026-12-14",
+     "team": "LAL"
+    },
+    {
+     "player": "Adou Thiero",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-10",
+     "team": "LAL"
+    },
+    {
+     "player": "Austin Reaves",
+     "status": "Available",
+     "injury": "Left Heel Contusion / Bone Bruise",
+     "date": "2026-11-27",
+     "team": "LAL"
+    },
+    {
+     "player": "Cameron Carr",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-17",
+     "team": "LAL"
+    },
+    {
+     "player": "Collin Sexton",
+     "status": "Available",
+     "injury": "Right Orbital Laceration",
+     "date": "2026-11-15",
+     "team": "LAL"
+    },
+    {
+     "player": "Jake LaRavia",
+     "status": "Available",
+     "injury": "Right Ankle Sprain",
+     "date": "2026-10-25",
+     "team": "LAL"
+    },
+    {
+     "player": "Luka Doncic",
+     "status": "Available",
+     "injury": "Right Calf Contusion",
+     "date": "2026-12-18",
+     "team": "LAL"
+    },
+    {
+     "player": "Quentin Grimes",
+     "status": "Available",
+     "injury": "Right Finger Sprain",
+     "date": "2026-11-14",
+     "team": "LAL"
+    },
+    {
+     "player": "Sandro Mamukelashvili",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-11-06",
+     "team": "LAL"
+    },
+    {
+     "player": "Walker Kessler",
+     "status": "Available",
+     "injury": "Right Lower Leg Soreness",
+     "date": "2026-11-18",
+     "team": "LAL"
+    },
+    {
+     "player": "Ziaire Williams",
+     "status": "Available",
+     "injury": "Left Foot Inflammation / Soreness",
+     "date": "2026-11-02",
+     "team": "LAL"
+    },
+    {
+     "player": "Trevon Brazile",
+     "status": "Out",
+     "injury": "Right Thumb Sprain",
+     "date": "2026-12-18",
+     "team": "DEN"
+    },
+    {
+     "player": "Derrick Jones",
+     "status": "Questionable",
+     "injury": "Trade Pending",
+     "date": "2026-12-18",
+     "team": "DEN"
+    },
+    {
+     "player": "Kris Dunn",
+     "status": "Questionable",
+     "injury": "Trade Pending",
+     "date": "2026-12-18",
+     "team": "DEN"
+    },
+    {
+     "player": "Rui Hachimura",
+     "status": "Questionable",
+     "injury": "Trade Pending",
+     "date": "2026-12-18",
+     "team": "DEN"
+    },
+    {
+     "player": "Alpha Diallo",
+     "status": "Available",
+     "injury": "Right Wrist Sprain",
+     "date": "2026-11-04",
+     "team": "DEN"
+    },
+    {
+     "player": "Cam Whitmore",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-07-30",
+     "team": "DEN"
+    },
+    {
+     "player": "Cameron Johnson",
+     "status": "Available",
+     "injury": "Lower Body Injury Management",
+     "date": "2026-11-09",
+     "team": "DEN"
+    },
+    {
+     "player": "Christian Braun",
+     "status": "Available",
+     "injury": "Illness",
+     "date": "2026-12-02",
+     "team": "DEN"
+    },
+    {
+     "player": "DeMar DeRozan",
+     "status": "Available",
+     "injury": "Low Back Spasms",
+     "date": "2026-12-01",
+     "team": "DEN"
+    },
+    {
+     "player": "Jamal Murray",
+     "status": "Available",
+     "injury": "Left Knee Injury Management",
+     "date": "2026-12-01",
+     "team": "DEN"
+    },
+    {
+     "player": "Julian Strawther",
+     "status": "Available",
+     "injury": "Left Knee Sprain",
+     "date": "2026-11-23",
+     "team": "DEN"
+    },
+    {
+     "player": "Marvin Bagley",
+     "status": "Available",
+     "injury": "",
+     "date": "2026-07-30",
+     "team": "DEN"
+    },
+    {
+     "player": "Nikola Jokic",
+     "status": "Available",
+     "injury": "Right Elbow Sprain",
+     "date": "2026-11-09",
+     "team": "DEN"
+    },
+    {
+     "player": "Spencer Jones",
+     "status": "Available",
+     "injury": "Left Thumb Sprain",
+     "date": "2026-12-18",
+     "team": "DEN"
+    }
+   ]
+  }
+ ]
+}
