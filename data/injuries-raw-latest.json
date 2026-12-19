@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-19T01:43:10+00:00",
+ "fetched_at": "2026-12-19T07:02:44+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8319,
+ "row_count": 8324,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -58460,6 +58460,41 @@
    "injury": "Right Oblique Strain",
    "date": "2026-12-18",
    "prevStatus": "Left Game"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "status": "Left Game",
+   "injury": "Right Knee Contusion",
+   "date": "2026-12-18",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Dillon Brooks",
+   "status": "Left Game",
+   "injury": "Left Knee Injury",
+   "date": "2026-12-18",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Ajay Mitchell",
+   "status": "Left Game",
+   "injury": "Left Knee Injury",
+   "date": "2026-12-18",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaylin Williams",
+   "status": "Left Game",
+   "injury": "Back Injury",
+   "date": "2026-12-18",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Neemias Queta",
+   "status": "Left Game",
+   "injury": "Right Knee Contusion",
+   "date": "2026-12-18",
+   "prevStatus": "Available"
   }
  ]
 }
