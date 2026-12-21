@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-20T17:52:11+00:00",
+ "fetched_at": "2026-12-21T01:35:54+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8403,
+ "row_count": 8456,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -59053,6 +59053,380 @@
    "status": "Left Game",
    "injury": "Left Shoulder Strain",
    "date": "2026-12-19",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Neemias Queta",
+   "status": "Out",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Probable",
+   "injury": "Right Adductor / Groin Soreness / Tightness",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Questionable",
+   "injury": "Left Pelvic Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Out",
+   "injury": "Left Abdominal Injury Management",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gui Santos",
+   "status": "Probable",
+   "injury": "Right Pelvic Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Brandon Ingram",
+   "status": "Probable",
+   "injury": "Head Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "status": "Probable",
+   "injury": "Head Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Injury",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Cameron Boozer",
+   "status": "Out",
+   "injury": "Right Medial Ankle Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Doubtful",
+   "eta": "4-6 weeks"
+  },
+  {
+   "player": "Davion Mitchell",
+   "status": "Available",
+   "injury": "Bilateral Hamstring Soreness",
+   "date": "2026-12-20",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Andrew Wiggins",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nate Ament",
+   "status": "Out",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tyler Herro",
+   "status": "Questionable",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caris LeVert",
+   "status": "Out",
+   "injury": "Left Patellar Tendinopathy",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Bones Hyland",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Questionable",
+   "injury": "Left Wrist Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Bryce McGowens",
+   "status": "Available",
+   "injury": "Flu - Like Symptoms",
+   "date": "2026-12-20",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Trendon Watford",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jalen Brunson",
+   "status": "Out",
+   "injury": "Left Wrist Soreness",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaylin Williams",
+   "status": "Out",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Goga Bitadze",
+   "status": "Out",
+   "injury": "Left Shoulder Strain",
+   "date": "2026-12-20",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Jalen Johnson",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-13",
+   "prevStatus": "Out",
+   "eta": "10-14 days"
+  },
+  {
+   "player": "Jalen Smith",
+   "status": "Out",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-19",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Out",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Andrew Wiggins",
+   "status": "Out",
+   "injury": "Bilateral Back Spasms",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Out",
+   "injury": "Right Calf Strain",
+   "date": "2026-12-18",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Goga Bitadze",
+   "status": "Out",
+   "injury": "Left Ruptured Pectoral Tendon",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Goga Bitadze",
+   "status": "Out",
+   "injury": "Left Ruptured Pectoral Tendon",
+   "date": "2026-12-20",
+   "prevStatus": "Out",
+   "eta": "7-10 months"
+  },
+  {
+   "player": "Dominick Barlow",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Out",
+   "injury": "Left Ankle Sprain / Bone Bruise",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Rayan Rupert",
+   "status": "Doubtful",
+   "injury": "Personal Reasons",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jabari Walker",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Dillon Brooks",
+   "status": "Out",
+   "injury": "Left Knee Soreness",
+   "date": "2026-12-20",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Luke Kennard",
+   "status": "Available",
+   "injury": "Cervical Thoracic Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jamison Battle",
+   "status": "Available",
+   "injury": "Low Back Tightness",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Out",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jamal Shead",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Available",
+   "injury": "Mid / Upper Back Spasm",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tre Johnson",
+   "status": "Out",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jabari Smith",
+   "status": "Left Game",
+   "injury": "",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jabari Smith",
+   "status": "Left Game",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Javonte Green",
+   "status": "Available",
+   "injury": "Left Adductor Strain",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Paul Reed",
+   "status": "Available",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tyler Herro",
+   "status": "Out",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Available",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-20",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gui Santos",
+   "status": "Available",
+   "injury": "Right Pelvic Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Available",
+   "injury": "Right Calf Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Bronny James",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Adou Thiero",
+   "status": "Questionable",
+   "injury": "Left Orbital Contusion",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Matisse Thybulle",
+   "status": "Questionable",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2026-12-20",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jrue Holiday",
+   "status": "Questionable",
+   "injury": "Left Shoulder Inflammation / Soreness",
+   "date": "2026-12-20",
    "prevStatus": "Available"
   }
  ]
