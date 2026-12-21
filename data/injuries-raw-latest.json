@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-21T19:43:29+00:00",
+ "fetched_at": "2026-12-21T21:45:52+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8479,
+ "row_count": 8490,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -59590,6 +59590,83 @@
    "injury": "Left Knee Tendon Strain",
    "date": "2026-12-20",
    "prevStatus": "Out"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2026-12-21",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Aaron Gordon",
+   "status": "Available",
+   "injury": "Return to Competition Reconditioning",
+   "date": "2026-12-21",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-21",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Available",
+   "injury": "Right Toe Injury Management",
+   "date": "2026-12-21",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Johnny Furphy",
+   "status": "Questionable",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-21",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Questionable",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-21",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Braden Smith",
+   "status": "Out",
+   "injury": "Right Shoulder Strain",
+   "date": "2026-12-21",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Adou Thiero",
+   "status": "Out",
+   "injury": "Left Orbital Contusion",
+   "date": "2026-12-21",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Questionable",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-21",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Braden Smith",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-21",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Day'Ron Sharpe",
+   "status": "Out",
+   "injury": "Right Hip Impingement",
+   "date": "2026-12-21",
+   "prevStatus": "Doubtful"
   }
  ]
 }
