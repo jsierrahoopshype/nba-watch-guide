@@ -1,246 +1,276 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "games": {
-  "0022600400": [
+  "0022600410": [
    {
-    "text": "Anthony Davis (WAS) is 21 points from 20,000 career points, which would make him the 53rd player to get there (19,979 now; averaging 24.8)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/anthony-davis-203076.html",
-    "kind": "milestone",
-    "anchor": "Anthony Davis"
-   },
-   {
-    "text": "Trae Young averages 27.4 points in his last 10 games against the Nets (23.0 over his last two seasons)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/trae-young-1629027.html",
+    "text": "LeBron James averages 28.1 points in his last 10 games against the Hornets (22.4 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/lebron-james-2544.html",
     "kind": "vs_opponent",
-    "anchor": "Trae Young"
+    "anchor": "LeBron James"
    },
    {
-    "text": "Julius Randle averages 25.7 points in his last 10 games against the Wizards (20.4 over his last two seasons)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/julius-randle-203944.html",
+    "text": "Joel Embiid averages 34.1 points in his last 10 games against the Hornets (29.3 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/joel-embiid-203954.html",
     "kind": "vs_opponent",
-    "anchor": "Julius Randle"
+    "anchor": "Joel Embiid"
    },
    {
-    "text": "Last met in the 1982 playoffs: Wizards won the series 2-0",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/washington-wizards.html",
+    "text": "Last met in the 2000 playoffs: 76ers won the series 3-1",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/philadelphia-76ers.html",
     "kind": "playoffs",
-    "anchor": "Wizards"
+    "anchor": "76ers"
    },
    {
-    "text": "Wizards lead the all-time series 111-103 (regular season); Nets 6-4 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/washington-wizards.html",
+    "text": "76ers lead the all-time series 70-61 (regular season); Hornets 1-9 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/philadelphia-76ers.html",
     "kind": "series",
-    "anchor": "Wizards"
+    "anchor": "76ers"
    }
   ],
-  "0022600401": [
+  "0022600411": [
    {
-    "text": "Clint Capela (HOU) needs 1 rebound to pass Gus Johnson for 102nd all-time (7,379 now; averaging 4.1)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/clint-capela-203991.html",
+    "text": "Karl-Anthony Towns (NYK) needs 23 points to pass Bob Cousy for 112th all-time (16,938 now; averaging 21.3)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/karl-anthony-towns-1626157.html",
     "kind": "milestone",
-    "anchor": "Clint Capela"
+    "anchor": "Karl-Anthony Towns"
    },
    {
-    "text": "Immanuel Quickley averages 21.6 points in his last 10 games against the Rockets (17.2 over his last two seasons)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/immanuel-quickley-1630193.html",
-    "kind": "vs_opponent",
-    "anchor": "Immanuel Quickley"
-   },
-   {
-    "text": "Rockets lead the all-time series 35-26 (regular season); Raptors 4-6 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/houston-rockets.html",
-    "kind": "series",
-    "anchor": "Rockets"
-   }
-  ],
-  "0022600402": [
-   {
-    "text": "Devin Booker (PHX) needs 18 points to pass Chet Walker, Isiah Thomas and Kyrie Irving for 70th all-time (18,814 now; averaging 25.7)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/devin-booker-1626164.html",
-    "kind": "milestone",
-    "anchor": "Devin Booker"
-   },
-   {
-    "text": "Suns have won 3 straight",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/phoenix-suns.html",
-    "kind": "team_streak",
-    "anchor": "Suns"
-   },
-   {
-    "text": "Last met in the 2005 playoffs: Suns won the series 4-0",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/phoenix-suns.html",
-    "kind": "playoffs",
-    "anchor": "Suns"
-   },
-   {
-    "text": "Suns lead the all-time series 64-48 (regular season); Grizzlies 6-4 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/phoenix-suns.html",
-    "kind": "series",
-    "anchor": "Suns"
-   }
-  ],
-  "0022600403": [
-   {
-    "text": "James Harden (CLE) needs 6 rebounds to pass Rudy LaRusso for 131st all-time (6,931 now; averaging 4.7)",
+    "text": "James Harden (CLE) needs 5 rebounds to pass Mark Eaton, Alvan Adams and Rudy LaRusso for 129th all-time (6,935 now; averaging 4.7)",
     "url": "https://hoopsmatic.com/streaks-droughts/players/james-harden-201935.html",
     "kind": "milestone",
     "anchor": "James Harden"
    },
    {
-    "text": "Donovan Mitchell (CLE) needs 27 points to pass Kiki Vandeweghe for 134th all-time (15,954 now; averaging 25.3)",
+    "text": "Donovan Mitchell (CLE) needs 25 points to pass Derek Harper, Rasheed Wallace and Amar'e Stoudemire for 131st all-time (15,982 now; averaging 25.4)",
     "url": "https://hoopsmatic.com/streaks-droughts/players/donovan-mitchell-1628378.html",
     "kind": "milestone",
     "anchor": "Donovan Mitchell"
    },
    {
-    "text": "Jazz have lost 4 straight",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/utah-jazz.html",
-    "kind": "team_streak",
-    "anchor": "Jazz"
-   },
-   {
-    "text": "Jazz lead the all-time series 63-55 (regular season); Cavaliers 7-3 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/utah-jazz.html",
-    "kind": "series",
-    "anchor": "Jazz"
-   }
-  ],
-  "0022600404": [
-   {
-    "text": "Domantas Sabonis (SAC) needs 8 rebounds to pass Juwan Howard for 99th all-time (7,421 now; averaging 13.0)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/domantas-sabonis-1627734.html",
+    "text": "Donovan Mitchell (CLE) is 18 points from 16,000 career points, which would make him the 133rd player to get there (15,982 now; averaging 25.4)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/donovan-mitchell-1628378.html",
     "kind": "milestone",
-    "anchor": "Domantas Sabonis"
+    "anchor": "Donovan Mitchell"
    },
    {
-    "text": "Heat lead the all-time series 49-27 (regular season); Heat 6-4 in the last 10 meetings",
+    "text": "Karl-Anthony Towns brings 30 straight double-doubles into tonight",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/karl-anthony-towns-1626157.html",
+    "kind": "player_streak",
+    "anchor": "Karl-Anthony Towns"
+   },
+   {
+    "text": "Last met in last season's playoffs: Knicks won the series 4-0",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/new-york-knicks.html",
+    "kind": "playoffs",
+    "anchor": "Knicks"
+   },
+   {
+    "text": "Knicks lead the all-time series 125-111 (regular season); Cavaliers 6-4 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/new-york-knicks.html",
+    "kind": "series",
+    "anchor": "Knicks"
+   }
+  ],
+  "0022600412": [
+   {
+    "text": "Paolo Banchero averages 27.8 points in his last 8 games against the Kings (23.2 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/paolo-banchero-1631094.html",
+    "kind": "vs_opponent",
+    "anchor": "Paolo Banchero"
+   },
+   {
+    "text": "Kings lead the all-time series 40-35 (regular season); Magic 5-5 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/sacramento-kings.html",
+    "kind": "series",
+    "anchor": "Kings"
+   }
+  ],
+  "0022600413": [
+   {
+    "text": "Damian Lillard (POR) is 26 points from 23,000 career points, which would make him the 37th player to get there (22,974 now; averaging 20.9)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/damian-lillard-203081.html",
+    "kind": "milestone",
+    "anchor": "Damian Lillard"
+   },
+   {
+    "text": "Jrue Holiday (POR) needs 2 steals to pass Larry Bird and Doug Christie for 43rd all-time (1,555 now; averaging 1.2)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/jrue-holiday-201950.html",
+    "kind": "milestone",
+    "anchor": "Jrue Holiday"
+   },
+   {
+    "text": "Julius Randle (BKN) needs 23 points to pass Jack Twyman for 138th all-time (15,818 now; averaging 22.6)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/julius-randle-203944.html",
+    "kind": "milestone",
+    "anchor": "Julius Randle"
+   },
+   {
+    "text": "Jordan Poole averages 21.5 points in his last 10 games against the Trail Blazers (17.1 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/jordan-poole-1629673.html",
+    "kind": "vs_opponent",
+    "anchor": "Jordan Poole"
+   },
+   {
+    "text": "Trail Blazers lead the all-time series 72-30 (regular season); Nets 4-6 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/portland-trail-blazers.html",
+    "kind": "series",
+    "anchor": "Trail Blazers"
+   }
+  ],
+  "0022600414": [
+   {
+    "text": "Klay Thompson averages 20.6 points in his last 10 games against the Bulls (13.0 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/klay-thompson-202691.html",
+    "kind": "vs_opponent",
+    "anchor": "Klay Thompson"
+   },
+   {
+    "text": "Last met in the 2013 playoffs: Heat won the series 4-1",
     "url": "https://hoopsmatic.com/streaks-droughts/teams/miami-heat.html",
-    "kind": "series",
+    "kind": "playoffs",
     "anchor": "Heat"
-   }
-  ],
-  "0022600405": [
-   {
-    "text": "Shai Gilgeous-Alexander brings 24 straight 20-point games into tonight",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/shai-gilgeous-alexander-1628983.html",
-    "kind": "player_streak",
-    "anchor": "Shai Gilgeous-Alexander"
    },
    {
-    "text": "Thunder lead the all-time series 75-73 (regular season); Hawks 4-6 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/oklahoma-city-thunder.html",
+    "text": "Bulls lead the all-time series 69-68 (regular season); Heat 5-5 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/chicago-bulls.html",
     "kind": "series",
-    "anchor": "Thunder"
+    "anchor": "Bulls"
    }
   ],
-  "0022600406": [
+  "0022600415": [
    {
-    "text": "Victor Wembanyama brings 14 straight 25-point games into tonight",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/victor-wembanyama-1641705.html",
-    "kind": "player_streak",
-    "anchor": "Victor Wembanyama"
+    "text": "Devin Booker (PHX) needs 33 points to pass Jason Terry for 69th all-time (18,849 now; averaging 26.0)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/devin-booker-1626164.html",
+    "kind": "milestone",
+    "anchor": "Devin Booker"
    },
    {
-    "text": "Pelicans have lost 3 straight",
+    "text": "Anthony Edwards (MIN) is 13 points from 11,000 career points, which would make him the 353rd player to get there (10,987 now; averaging 33.2)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/anthony-edwards-1630162.html",
+    "kind": "milestone",
+    "anchor": "Anthony Edwards"
+   },
+   {
+    "text": "Miles Bridges averages 22.3 points in his last 10 games against the Timberwolves (18.1 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/miles-bridges-1628970.html",
+    "kind": "vs_opponent",
+    "anchor": "Miles Bridges"
+   },
+   {
+    "text": "Devin Booker brings 4 straight 30-point games into tonight",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/devin-booker-1626164.html",
+    "kind": "player_streak",
+    "anchor": "Devin Booker"
+   },
+   {
+    "text": "Suns have won 4 straight",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/phoenix-suns.html",
+    "kind": "team_streak",
+    "anchor": "Suns"
+   },
+   {
+    "text": "Last met in the 2024 playoffs: Timberwolves won the series 4-0",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/minnesota-timberwolves.html",
+    "kind": "playoffs",
+    "anchor": "Timberwolves"
+   },
+   {
+    "text": "Suns lead the all-time series 85-50 (regular season); Timberwolves 6-4 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/phoenix-suns.html",
+    "kind": "series",
+    "anchor": "Suns"
+   }
+  ],
+  "0022600416": [
+   {
+    "text": "Pelicans have lost 4 straight",
     "url": "https://hoopsmatic.com/streaks-droughts/teams/new-orleans-pelicans.html",
     "kind": "team_streak",
     "anchor": "Pelicans"
    },
    {
-    "text": "Last met in the 2008 playoffs: Spurs won the series 4-3",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/san-antonio-spurs.html",
-    "kind": "playoffs",
-    "anchor": "Spurs"
-   },
-   {
-    "text": "Spurs lead the all-time series 60-30 (regular season); Pelicans 3-7 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/san-antonio-spurs.html",
+    "text": "Pelicans lead the all-time series 47-45 (regular season); Pelicans 3-7 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/new-orleans-pelicans.html",
     "kind": "series",
-    "anchor": "Spurs"
-   },
-   {
-    "text": "De'Aaron Fox turns 29 today",
-    "url": "https://hoopsmatic.com/nba-born-died/born-on/december-20/",
-    "kind": "birthday",
-    "anchor": "De'Aaron Fox"
+    "anchor": "Pelicans"
    }
   ],
-  "0022600407": [
+  "0022600417": [
    {
-    "text": "Mike Conley (BOS) needs 1 point to pass Buck Williams for 115th all-time (16,784 now; averaging 5.8)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/mike-conley-201144.html",
-    "kind": "milestone",
-    "anchor": "Mike Conley"
-   },
-   {
-    "text": "Jayson Tatum averages 31.2 points in his last 10 games against the Pistons (26.4 over his last two seasons)",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/jayson-tatum-1628369.html",
-    "kind": "vs_opponent",
-    "anchor": "Jayson Tatum"
-   },
-   {
-    "text": "Jayson Tatum brings 4 straight 30-point games into tonight",
-    "url": "https://hoopsmatic.com/streaks-droughts/players/jayson-tatum-1628369.html",
+    "text": "Victor Wembanyama brings 15 straight 25-point games into tonight",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/victor-wembanyama-1641705.html",
     "kind": "player_streak",
-    "anchor": "Jayson Tatum"
+    "anchor": "Victor Wembanyama"
    },
    {
-    "text": "Celtics have won 8 straight",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/boston-celtics.html",
-    "kind": "team_streak",
-    "anchor": "Celtics"
-   },
-   {
-    "text": "Last met in the 2008 playoffs: Celtics won the series 4-2",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/boston-celtics.html",
-    "kind": "playoffs",
-    "anchor": "Celtics"
-   },
-   {
-    "text": "Celtics lead the all-time series 236-130 (regular season); Celtics 5-5 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/boston-celtics.html",
-    "kind": "series",
-    "anchor": "Celtics"
-   }
-  ],
-  "0022600408": [
-   {
-    "text": "Warriors have lost 3 straight",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/golden-state-warriors.html",
-    "kind": "team_streak",
-    "anchor": "Warriors"
-   },
-   {
-    "text": "Bucks have lost 6 straight",
+    "text": "Bucks have lost 7 straight",
     "url": "https://hoopsmatic.com/streaks-droughts/teams/milwaukee-bucks.html",
     "kind": "team_streak",
     "anchor": "Bucks"
    },
    {
-    "text": "Last met in the 1973 playoffs: Warriors won the series 4-2",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/golden-state-warriors.html",
-    "kind": "playoffs",
-    "anchor": "Warriors"
-   },
-   {
-    "text": "Bucks lead the all-time series 88-62 (regular season); Bucks 4-6 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/milwaukee-bucks.html",
+    "text": "Spurs lead the all-time series 56-48 (regular season); Spurs 5-5 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/san-antonio-spurs.html",
     "kind": "series",
-    "anchor": "Bucks"
+    "anchor": "Spurs"
    }
   ],
-  "0022600409": [
+  "0022600418": [
    {
-    "text": "Clippers have lost 6 straight",
+    "text": "T.J. McConnell (IND) needs 5 assists to pass Micheal Ray Richardson for 139th all-time (3,895 now; averaging 4.4)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/t-j-mcconnell-204456.html",
+    "kind": "milestone",
+    "anchor": "T.J. McConnell"
+   },
+   {
+    "text": "Luka Dončić brings 21 straight 25-point games into tonight",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/luka-doncic-1629029.html",
+    "kind": "player_streak",
+    "anchor": "Luka Dončić"
+   },
+   {
+    "text": "Lakers have won 4 straight",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/los-angeles-lakers.html",
+    "kind": "team_streak",
+    "anchor": "Lakers"
+   },
+   {
+    "text": "Last met in the 2000 playoffs: Lakers won the series 4-2",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/los-angeles-lakers.html",
+    "kind": "playoffs",
+    "anchor": "Lakers"
+   },
+   {
+    "text": "Lakers lead the all-time series 69-35 (regular season); Lakers 7-3 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/los-angeles-lakers.html",
+    "kind": "series",
+    "anchor": "Lakers"
+   }
+  ],
+  "0022600419": [
+   {
+    "text": "Nikola Jokić averages 32.3 points in his last 10 games against the Clippers (27.9 over his last two seasons)",
+    "url": "https://hoopsmatic.com/streaks-droughts/players/nikola-jokic-203999.html",
+    "kind": "vs_opponent",
+    "anchor": "Nikola Jokić"
+   },
+   {
+    "text": "Clippers have lost 7 straight",
     "url": "https://hoopsmatic.com/streaks-droughts/teams/la-clippers.html",
     "kind": "team_streak",
     "anchor": "Clippers"
    },
    {
-    "text": "Pacers lead the all-time series 61-41 (regular season); Clippers 5-5 in the last 10 meetings",
-    "url": "https://hoopsmatic.com/streaks-droughts/teams/indiana-pacers.html",
+    "text": "Last met in the 2025 playoffs: Nuggets won the series 4-3",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/denver-nuggets.html",
+    "kind": "playoffs",
+    "anchor": "Nuggets"
+   },
+   {
+    "text": "Nuggets lead the all-time series 112-88 (regular season); Clippers 5-5 in the last 10 meetings",
+    "url": "https://hoopsmatic.com/streaks-droughts/teams/denver-nuggets.html",
     "kind": "series",
-    "anchor": "Pacers"
+    "anchor": "Nuggets"
    }
   ]
  }
