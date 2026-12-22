@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-22T19:59:29+00:00",
+ "fetched_at": "2026-12-22T22:51:00+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8525,
+ "row_count": 8540,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -59915,6 +59915,113 @@
    "injury": "Right Hamstring Tightness / Soreness",
    "date": "2026-12-22",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Questionable",
+   "injury": "Left Hip Contusion",
+   "date": "2026-12-22",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caleb Wilson",
+   "status": "Doubtful",
+   "injury": "Right Metacarpal Fracture",
+   "date": "2026-12-22",
+   "prevStatus": "Out",
+   "eta": "4-6 week"
+  },
+  {
+   "player": "Tarik Biberovic",
+   "status": "Out",
+   "injury": "Right Heel Bursitis",
+   "date": "2026-12-22",
+   "prevStatus": "Doubtful",
+   "eta": "Day-to-day"
+  },
+  {
+   "player": "Charles Bassey",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2026-12-22",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Out",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Out",
+   "injury": "Left Abdominal Injury Management",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Al Horford",
+   "status": "Out",
+   "injury": "Bilateral Low Back Injury Management",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Devin Vassell",
+   "status": "Available",
+   "injury": "Right Hip Tightness",
+   "date": "2026-12-22",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-22",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Available",
+   "injury": "Right Toe Soreness",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Steven Adams",
+   "status": "Available",
+   "injury": "Low Back Spasms",
+   "date": "2026-12-22",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Right Big Toe Inflammation",
+   "date": "2026-12-22",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Marcus Smart",
+   "status": "Questionable",
+   "injury": "Low Back Tightness",
+   "date": "2026-12-22",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jabari Smith",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-22",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Neemias Queta",
+   "status": "Probable",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2026-12-22",
+   "prevStatus": "Out"
   }
  ]
 }
