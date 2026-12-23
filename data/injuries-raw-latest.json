@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-23T01:53:20+00:00",
+ "fetched_at": "2026-12-23T05:09:46+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8581,
+ "row_count": 8585,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -60308,6 +60308,34 @@
    "player": "Domantas Sabonis",
    "status": "Questionable",
    "injury": "Left Thigh Soreness",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Sergio De Larrea",
+   "status": "Available",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-22",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Naji Marshall",
+   "status": "Available",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-12-22",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Anthony Melton",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
    "date": "2026-12-22",
    "prevStatus": "Questionable"
   }
