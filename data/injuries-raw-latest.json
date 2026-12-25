@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-24T22:51:21+00:00",
+ "fetched_at": "2026-12-25T01:52:57+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8651,
+ "row_count": 8665,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -60804,6 +60804,105 @@
    "injury": "Head Injury",
    "date": "2026-12-23",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "status": "Questionable",
+   "injury": "Right Achilles Tendon Repair / Surgery",
+   "date": "2026-12-24",
+   "prevStatus": "Out",
+   "eta": "12 months"
+  },
+  {
+   "player": "Bones Hyland",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Questionable",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Questionable",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-12-24",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Caruso",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-24",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "DeMar DeRozan",
+   "status": "Out",
+   "injury": "Not With Team",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Questionable",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Probable",
+   "injury": "Left Abdominal Injury Management",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "DeMar DeRozan",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-12-24",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Spencer Jones",
+   "status": "Out",
+   "injury": "Left Thumb Sprain",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Adem Bona",
+   "status": "Probable",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-24",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Probable",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-24",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Out",
+   "injury": "Right Calf Contusion",
+   "date": "2026-12-24",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Out",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-12-24",
+   "prevStatus": "Out"
   }
  ]
 }
