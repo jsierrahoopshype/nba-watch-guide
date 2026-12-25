@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-25T13:24:57+00:00",
+ "fetched_at": "2026-12-25T22:51:04+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8665,
+ "row_count": 8671,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -60902,6 +60902,48 @@
    "status": "Out",
    "injury": "Right Quadriceps Contusion",
    "date": "2026-12-24",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Available",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Out",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Adem Bona",
+   "status": "Available",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-25",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-25",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Available",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-25",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jase Richardson",
+   "status": "Questionable",
+   "injury": "Concussion",
+   "date": "2026-12-25",
    "prevStatus": "Out"
   }
  ]
