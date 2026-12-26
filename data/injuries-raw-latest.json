@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-26T01:53:14+00:00",
+ "fetched_at": "2026-12-26T05:09:40+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8695,
+ "row_count": 8701,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61113,6 +61113,48 @@
    "player": "Jusuf Nurkic",
    "status": "Questionable",
    "injury": "Right Foot Injury Management",
+   "date": "2026-12-25",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-25",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Keaton Wagler",
+   "status": "Available",
+   "injury": "Left Adductor / Groin Soreness / Tightness",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Available",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Available",
+   "injury": "Left Abdominal Injury Management",
+   "date": "2026-12-25",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Yanic Konan Niederhauser",
+   "status": "Available",
+   "injury": "Head Injury",
+   "date": "2026-12-25",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Jaylen Clark",
+   "status": "Left Game",
+   "injury": "Right Hamstring Soreness",
    "date": "2026-12-25",
    "prevStatus": "Available"
   }
