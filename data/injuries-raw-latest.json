@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-26T13:25:12+00:00",
+ "fetched_at": "2026-12-26T22:50:50+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8701,
+ "row_count": 8722,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61156,6 +61156,155 @@
    "status": "Left Game",
    "injury": "Right Hamstring Soreness",
    "date": "2026-12-25",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grayson Allen",
+   "status": "Out",
+   "injury": "Right Knee Inflammation",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Probable",
+   "injury": "Left Hip Contusion",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Patrick Williams",
+   "status": "Out",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Caleb Wilson",
+   "status": "Probable",
+   "injury": "Right Metacarpal Fracture",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable",
+   "eta": "4-6 week"
+  },
+  {
+   "player": "Tarik Biberovic",
+   "status": "Probable",
+   "injury": "Right Heel Bursitis",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable",
+   "eta": "Day-to-day"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Doubtful",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Naji Marshall",
+   "status": "Probable",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Available",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Available",
+   "injury": "Left Achilles Tendinitis",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jase Richardson",
+   "status": "Out",
+   "injury": "Concussion Protocol",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Out",
+   "injury": "Mid Back Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kyshawn George",
+   "status": "Out",
+   "injury": "Right Groin Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Lauri Markkanen",
+   "status": "Available",
+   "injury": "Left Calf Contusion",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "status": "Out",
+   "injury": "Right Foot Injury Management",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Questionable",
+   "injury": "Right Calf Strain",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nate Ament",
+   "status": "Available",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Ousmane Dieng",
+   "status": "Out",
+   "injury": "Left Finger Fracture Injury Management",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tyler Herro",
+   "status": "Available",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Out",
+   "injury": "Abdominal Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caris LeVert",
+   "status": "Probable",
+   "injury": "Left Patellar Tendinopathy",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kel'el Ware",
+   "status": "Questionable",
+   "injury": "Left Hamstring Soreness",
+   "date": "2026-12-26",
    "prevStatus": "Available"
   }
  ]
