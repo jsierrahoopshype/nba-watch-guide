@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-25T22:51:04+00:00",
+ "fetched_at": "2026-12-26T01:53:14+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8671,
+ "row_count": 8695,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -60945,6 +60945,176 @@
    "injury": "Concussion",
    "date": "2026-12-25",
    "prevStatus": "Out"
+  },
+  {
+   "player": "Grayson Allen",
+   "status": "Questionable",
+   "injury": "Right Knee Injury",
+   "date": "2026-12-25",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Coby White",
+   "status": "Out",
+   "injury": "Left Groin Injury",
+   "date": "2026-12-25",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Questionable",
+   "injury": "Left Hip Contusion",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Patrick Williams",
+   "status": "Questionable",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Caleb Wilson",
+   "status": "Questionable",
+   "injury": "Right Metacarpal Fracture",
+   "date": "2026-12-25",
+   "prevStatus": "Out",
+   "eta": "4-6 week"
+  },
+  {
+   "player": "Tarik Biberovic",
+   "status": "Questionable",
+   "injury": "Right Heel Bursitis",
+   "date": "2026-12-25",
+   "prevStatus": "Out",
+   "eta": "Day-to-day"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Questionable",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Naji Marshall",
+   "status": "Questionable",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "status": "Available",
+   "injury": "Right Achilles Tendon Repair / Surgery",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Bennedict Mathurin",
+   "status": "Questionable",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Karlo Matkovic",
+   "status": "Questionable",
+   "injury": "Left Achilles Tendinitis",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zion Williamson",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Collin Gillespie",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Ja Morant",
+   "status": "Available",
+   "injury": "Nasal Fracture",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jamison Battle",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Questionable",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Questionable",
+   "injury": "Mid Back Soreness",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyshawn George",
+   "status": "Questionable",
+   "injury": "Right Groin Soreness",
+   "date": "2026-12-25",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grayson Allen",
+   "status": "Questionable",
+   "injury": "Right Knee Inflammation",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Coby White",
+   "status": "Out",
+   "injury": "Left Groin Strain",
+   "date": "2026-12-25",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jase Richardson",
+   "status": "Questionable",
+   "injury": "Concussion Protocol",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Braden Smith",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-25",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Lauri Markkanen",
+   "status": "Questionable",
+   "injury": "Left Calf Contusion",
+   "date": "2026-12-25",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jusuf Nurkic",
+   "status": "Questionable",
+   "injury": "Right Foot Injury Management",
+   "date": "2026-12-25",
+   "prevStatus": "Available"
   }
  ]
 }
