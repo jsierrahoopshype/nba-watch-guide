@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-26T22:50:50+00:00",
+ "fetched_at": "2026-12-27T01:53:47+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8722,
+ "row_count": 8747,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61304,6 +61304,181 @@
    "player": "Kel'el Ware",
    "status": "Questionable",
    "injury": "Left Hamstring Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jabari Smith",
+   "status": "Probable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Caruso",
+   "status": "Out",
+   "injury": "Left Ankle Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "status": "Out",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "status": "Out",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jamison Battle",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Noa Essengue",
+   "status": "Available",
+   "injury": "Left Hip Contusion",
+   "date": "2026-12-26",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Caleb Wilson",
+   "status": "Available",
+   "injury": "Right Metacarpal Fracture",
+   "date": "2026-12-26",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Available",
+   "injury": "Right Oblique Strain",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Doubtful",
+   "injury": "Illness",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Collin Gillespie",
+   "status": "Available",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-26",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tarik Biberovic",
+   "status": "Available",
+   "injury": "Right Heel Bursitis",
+   "date": "2026-12-26",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Tobi Lawal",
+   "status": "Out",
+   "injury": "Right Ankle Impingement",
+   "date": "2026-12-26",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Naji Marshall",
+   "status": "Available",
+   "injury": "Right Shoulder Stinger",
+   "date": "2026-12-26",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Probable",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Questionable",
+   "injury": "Right Hip Contusion",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Doubtful",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaylen Clark",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-26",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "status": "Out",
+   "injury": "Right Achilles Injury Management",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Questionable",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain / Bone Bruise",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kevin Porter",
+   "status": "Left Game",
+   "injury": "Returnto Competition Reconditioning",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kevin Porter",
+   "status": "Left Game",
+   "injury": "Right Hip ",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kevin Porter",
+   "status": "Left Game",
+   "injury": "Right Hip Soreness",
+   "date": "2026-12-26",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "John Collins",
+   "status": "Left Game",
+   "injury": "Left Ankle Injury",
    "date": "2026-12-26",
    "prevStatus": "Available"
   }
