@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-27T22:50:48+00:00",
+ "fetched_at": "2026-12-28T01:53:34+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8779,
+ "row_count": 8796,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61705,6 +61705,125 @@
    "injury": "Right Hipsoreness",
    "date": "2026-12-27",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Stephon Castle",
+   "status": "Available",
+   "injury": "Right Biceps Contusion",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-27",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Johnny Furphy",
+   "status": "Out",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tolu Smith",
+   "status": "Out",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-27",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Doubtful",
+   "injury": "Right Hip Contusion",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Austin Reaves",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Available",
+   "injury": "Right Elbow Injury Management",
+   "date": "2026-12-27",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Out",
+   "injury": "Right Hip Contusion",
+   "date": "2026-12-27",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Out",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-12-27",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain / Bone Bruise",
+   "date": "2026-12-27",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Out",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Available",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Austin Reaves",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Scotty Pippen Jr",
+   "status": "Available",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kris Murray",
+   "status": "Out",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-27",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Left Game",
+   "injury": "Migraine",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
   }
  ]
 }
