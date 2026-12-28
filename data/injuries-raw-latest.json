@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-28T01:53:34+00:00",
+ "fetched_at": "2026-12-28T05:10:50+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8796,
+ "row_count": 8800,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61824,6 +61824,34 @@
    "injury": "Migraine",
    "date": "2026-12-27",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Donovan Clingan",
+   "status": "Left Game",
+   "injury": "",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Donovan Clingan",
+   "status": "Left Game",
+   "injury": "Right Ankle Injury",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Left Game",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Left Game",
+   "injury": "Right Shoulder Injury",
+   "date": "2026-12-27",
+   "prevStatus": "Left Game"
   }
  ]
 }
