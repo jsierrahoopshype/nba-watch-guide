@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-28T13:27:34+00:00",
+ "fetched_at": "2026-12-28T22:52:13+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8800,
+ "row_count": 8816,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61852,6 +61852,119 @@
    "injury": "Right Shoulder Injury",
    "date": "2026-12-27",
    "prevStatus": "Left Game"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Available",
+   "injury": "Left Ankle Sprain / Bone Bruise",
+   "date": "2026-12-28",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nate Bittle",
+   "status": "Probable",
+   "injury": "Right Shin / Tibia Inflammation",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Available",
+   "injury": "Left Ankle Sprain / Bone Bruise",
+   "date": "2026-12-27",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jase Richardson",
+   "status": "Questionable",
+   "injury": "Concussion Protocol",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Questionable",
+   "injury": "Left Midfoot Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Patrick Williams",
+   "status": "Available",
+   "injury": "Right Hamstring Tightness / Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Doubtful",
+   "injury": "Illness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Out",
+   "injury": "Right Knee Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Out",
+   "injury": "Bilateral Low Back Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Al Horford",
+   "status": "Out",
+   "injury": "Bilateral Low Back Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Donte DiVincenzo",
+   "status": "Available",
+   "injury": "Right Achilles Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Out",
+   "injury": "Right Shoulder Injury",
+   "date": "2026-12-28",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Out",
+   "injury": "Right Shoulder Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Ousmane Dieng",
+   "status": "Available",
+   "injury": "Left Finger Fracture Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kyle Kuzma",
+   "status": "Out",
+   "injury": "Right External Oblique Muscle Strain",
+   "date": "2026-12-26",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jonathan Kuminga",
+   "status": "Out",
+   "injury": "Right Shoulder Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Out",
+   "eta": "3-4 weeks"
   }
  ]
 }
