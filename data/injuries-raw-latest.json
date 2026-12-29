@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-29T13:26:51+00:00",
+ "fetched_at": "2026-12-29T22:51:03+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8848,
+ "row_count": 8862,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -62191,6 +62191,105 @@
    "injury": "Lower Back Soreness",
    "date": "2026-12-28",
    "prevStatus": "Available"
+  },
+  {
+   "player": "CJ McCollum",
+   "status": "Probable",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable",
+   "eta": "4-6 weeks"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Probable",
+   "injury": "Left Midfoot Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Zach Collins",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Doubtful",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Probable",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Ryan Rollins",
+   "status": "Out",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jase Richardson",
+   "status": "Available",
+   "injury": "Concussion Protocol",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jaylen Brown",
+   "status": "Questionable",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Left IT Band Tightness",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Questionable",
+   "injury": "Right Hamstring Injury Management",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tolu Smith",
+   "status": "Questionable",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaylen Brown",
+   "status": "Out",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Damian Lillard",
+   "status": "Available",
+   "injury": "Right Calf Injury Management",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
   }
  ]
 }
