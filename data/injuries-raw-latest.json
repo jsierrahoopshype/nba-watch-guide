@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-29T01:59:28+00:00",
+ "fetched_at": "2026-12-29T05:13:28+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8816,
+ "row_count": 8848,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -61965,6 +61965,232 @@
    "date": "2026-12-28",
    "prevStatus": "Out",
    "eta": "3-4 weeks"
+  },
+  {
+   "player": "Corey Kispert",
+   "status": "Questionable",
+   "injury": "Personal Reasons",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "CJ McCollum",
+   "status": "Questionable",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-28",
+   "prevStatus": "Out",
+   "eta": "4-6 weeks"
+  },
+  {
+   "player": "Moussa Diabate",
+   "status": "Probable",
+   "injury": "Concussion - Like Symptoms",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Naz Reid",
+   "status": "Probable",
+   "injury": "Right Patellar Tendinopathy",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Rui Hachimura",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-28",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Johnny Furphy",
+   "status": "Available",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Aaron Nesmith",
+   "status": "Available",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Pascal Siakam",
+   "status": "Questionable",
+   "injury": "Personal Reasons",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jarace Walker",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Brandon Ingram",
+   "status": "Available",
+   "injury": "Right Foot / Heel Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Questionable",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Luka Doncic",
+   "status": "Questionable",
+   "injury": "Right Quadriceps Contusion",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kris Murray",
+   "status": "Questionable",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Caruso",
+   "status": "Available",
+   "injury": "Left Ankle Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Shai Gilgeous-Alexander",
+   "status": "Available",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Isaiah Hartenstein",
+   "status": "Available",
+   "injury": "Low Back Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Questionable",
+   "injury": "Sprain / Bone Bruise Injury",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Questionable",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Donovan Clingan",
+   "status": "Questionable",
+   "injury": "Right Ankle Injury",
+   "date": "2026-12-28",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Damian Lillard",
+   "status": "Questionable",
+   "injury": "Right Calf Injury Management",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Robert Williams",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jordan McLaughlin",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Victor Wembanyama",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jamison Battle",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nate Bittle",
+   "status": "Available",
+   "injury": "Right Shin / Tibia Inflammation",
+   "date": "2026-12-28",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Ben Sheppard",
+   "status": "Out",
+   "injury": "Left Meniscus Surgery",
+   "date": "2026-10-23",
+   "prevStatus": "Out",
+   "eta": "3-6 months"
+  },
+  {
+   "player": "Donovan Clingan",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2026-12-28",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Leaky Black",
+   "status": "Out",
+   "injury": "Left Plantar Fasciitis",
+   "date": "2026-12-23",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Will Richard",
+   "status": "Left Game",
+   "injury": "Left Thumb UCL Tear",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Will Richard",
+   "status": "Left Game",
+   "injury": "Lower Back Soreness",
+   "date": "2026-12-28",
+   "prevStatus": "Available"
   }
  ]
 }
