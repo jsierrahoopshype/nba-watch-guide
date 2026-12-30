@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-29T22:51:03+00:00",
+ "fetched_at": "2026-12-30T01:53:15+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8862,
+ "row_count": 8886,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -62290,6 +62290,176 @@
    "injury": "Right Calf Injury Management",
    "date": "2026-12-29",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Corey Kispert",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "CJ McCollum",
+   "status": "Available",
+   "injury": "Left Calf Strain",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Devin Carter",
+   "status": "Questionable",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Amari Williams",
+   "status": "Available",
+   "injury": "Wisdom Teeth Extraction",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Moussa Diabate",
+   "status": "Available",
+   "injury": "Concussion - Like Symptoms",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Naz Reid",
+   "status": "Available",
+   "injury": "Right Patellar Tendinopathy",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Available",
+   "injury": "Left Midfoot Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Zach Collins",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Pascal Siakam",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jarace Walker",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Out",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Isaiah Jackson",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Available",
+   "injury": "Right Foot Inflammation / Soreness",
+   "date": "2026-12-29",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Saddiq Bey",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Probable",
+   "injury": "Right Calf Strain",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Nate Bittle",
+   "status": "Questionable",
+   "injury": "Right Shin / Tibia Inflammation",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "status": "Questionable",
+   "injury": "Right Finger Sprain",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Out",
+   "injury": "Not With Team",
+   "date": "2026-12-29",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kyshawn George",
+   "status": "Questionable",
+   "injury": "Right Groin Soreness",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Questionable",
+   "injury": "Migraine",
+   "date": "2026-12-29",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-03-23",
+   "prevStatus": "Out",
+   "eta": "9 months"
+  },
+  {
+   "player": "Kristaps Porzingis",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-10-20",
+   "prevStatus": "Out",
+   "eta": "9-12 months"
+  },
+  {
+   "player": "Draymond Green",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-28",
+   "prevStatus": "Out"
   }
  ]
 }
