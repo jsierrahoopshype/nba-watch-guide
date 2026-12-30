@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-30T13:27:31+00:00",
+ "fetched_at": "2026-12-30T22:50:32+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8904,
+ "row_count": 8913,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -62588,6 +62588,69 @@
    "injury": "Right Knee Injury",
    "date": "2026-12-29",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Devin Carter",
+   "status": "Out",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Probable",
+   "injury": "Left Midfoot Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Zach Collins",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Saddiq Bey",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Michael Porter",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Available",
+   "injury": "Right Calf Strain",
+   "date": "2026-12-30",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Jaxson Hayes",
+   "status": "Questionable",
+   "injury": "Left Knee Tendinitis",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kyshawn George",
+   "status": "Out",
+   "injury": "Right Groin Strain",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Out",
+   "injury": "Migraine",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
   }
  ]
 }
