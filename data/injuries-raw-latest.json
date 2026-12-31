@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-30T22:50:32+00:00",
+ "fetched_at": "2026-12-31T01:53:20+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8913,
+ "row_count": 8940,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -62651,6 +62651,195 @@
    "injury": "Migraine",
    "date": "2026-12-30",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Nicolas Claxton",
+   "status": "Available",
+   "injury": "Left Midfoot Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Zach Collins",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Derrick Jones",
+   "status": "Out",
+   "injury": "Right Adductor Strain",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jalen Duren",
+   "status": "Available",
+   "injury": "Right Hamstring Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Tolu Smith",
+   "status": "Available",
+   "injury": "Right Knee Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Out",
+   "injury": "Left Knee Effusion / Swelling",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Out",
+   "injury": "Trade Pendings",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Out",
+   "injury": "Trade Pending",
+   "date": "2026-12-29",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Kevin Durant",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Left IT Band Tightness",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alperen Sengun",
+   "status": "Questionable",
+   "injury": "Right Hand Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Fred VanVleet",
+   "status": "Out",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Questionable",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Questionable",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Questionable",
+   "injury": "Right Foot Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Keaton Wagler",
+   "status": "Questionable",
+   "injury": "Left Shoulder Soreness",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Probable",
+   "injury": "Right Hip Contusion",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Michael Porter",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jaylin Williams",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jaylen Brown",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management Injury / Illness - Left Ankle",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Out",
+   "injury": "Sprain / Bone Bruise Injury",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Out",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Nate Bittle",
+   "status": "Available",
+   "injury": "Right Shin / Tibia Inflammation",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "status": "Out",
+   "injury": "Right Finger Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "De'Andre Hunter",
+   "status": "Questionable",
+   "injury": "Right Hip Soreness / Tightness",
+   "date": "2026-12-30",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Keegan Murray",
+   "status": "Questionable",
+   "injury": "Left Ankle Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Gabe Vincent",
+   "status": "Out",
+   "injury": "Right MCL Sprain",
+   "date": "2026-12-30",
+   "prevStatus": "Left Game"
   }
  ]
 }
