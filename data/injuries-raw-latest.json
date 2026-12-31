@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-31T13:27:04+00:00",
+ "fetched_at": "2026-12-31T22:51:07+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8944,
+ "row_count": 8973,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -62868,6 +62868,210 @@
    "injury": "Left Knee Tendinitis",
    "date": "2026-12-30",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jock Landale",
+   "status": "Out",
+   "injury": "Left Knee Inflammation",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Grant Williams",
+   "status": "Out",
+   "injury": "Personal Reasons",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "TJ McConnell",
+   "status": "Available",
+   "injury": "Left Hamstring Injury Management",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Out",
+   "injury": "Right Foot Injury Management",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Keaton Wagler",
+   "status": "Available",
+   "injury": "Left Shoulder Soreness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Cameron Carr",
+   "status": "Available",
+   "injury": "Right Hip Contusion",
+   "date": "2026-12-31",
+   "prevStatus": "Probable"
+  },
+  {
+   "player": "Walker Kessler",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tim Hardaway Jr",
+   "status": "Questionable",
+   "injury": "Headillness",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Saddiq Bey",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Questionable",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Michael Porter",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zion Williamson",
+   "status": "Out",
+   "injury": "Lower Back Pain",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "De'Andre Hunter",
+   "status": "Out",
+   "injury": "Right Hip Soreness / Tightness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Keegan Murray",
+   "status": "Available",
+   "injury": "Left Ankle Injury Management",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Available",
+   "injury": "Left Ankle Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Out",
+   "injury": "Left Toe Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jalen Brunson",
+   "status": "Questionable",
+   "injury": "Right Cervical Compression",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Out",
+   "injury": "Right Calf Injury Recovery",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Questionable",
+   "injury": "Right Rib Contusion",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "status": "Questionable",
+   "injury": "Right Finger Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Questionable",
+   "injury": "Migraine",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Alex Sarr",
+   "status": "Questionable",
+   "injury": "Right Thumb Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Brandin Podziemski",
+   "status": "Out",
+   "injury": "Oblique Strain",
+   "date": "2026-12-31",
+   "prevStatus": "Available",
+   "eta": "2-3 weeks"
+  },
+  {
+   "player": "Cooper Flagg",
+   "status": "Doubtful",
+   "injury": "Right Arm Contusion",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Daniel Gafford",
+   "status": "Doubtful",
+   "injury": "Left Knee Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Doubtful",
+   "injury": "Left Ankle Contusion",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Kevin Durant",
+   "status": "Available",
+   "injury": "Rest",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Left IT Band Tightness",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Fred VanVleet",
+   "status": "Available",
+   "injury": "Right Knee Injury Management",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
   }
  ]
 }
