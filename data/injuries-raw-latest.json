@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2026-12-31T22:51:07+00:00",
+ "fetched_at": "2027-01-01T01:53:36+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8973,
+ "row_count": 8996,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -63072,6 +63072,167 @@
    "injury": "Right Knee Injury Management",
    "date": "2026-12-31",
    "prevStatus": "Out"
+  },
+  {
+   "player": "Anthony Davis",
+   "status": "Available",
+   "injury": "Trade Pending",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Available",
+   "injury": "Not With Team",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Walker Kessler",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "status": "Questionable",
+   "injury": "Left Toe Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "VJ Edgecombe",
+   "status": "Questionable",
+   "injury": "Lumbar Spine Contusion",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Joel Embiid",
+   "status": "Available",
+   "injury": "Sprain / Bone Bruise Injury",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "LeBron James",
+   "status": "Available",
+   "injury": "Low Back / Sciatica Management",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tim Hardaway Jr",
+   "status": "Out",
+   "injury": "Headillness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Out",
+   "injury": "Not With Team",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Out",
+   "injury": "torn left patellar tendon",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Out",
+   "injury": "Torn Left Patellar tendon",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Moses Moody",
+   "status": "Out",
+   "injury": "Torn Left Patellar Tendon",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jalen Brunson",
+   "status": "Available",
+   "injury": "Right Cervical Compression",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Ace Bailey",
+   "status": "Out",
+   "injury": "Right Hip Soreness / Tightness",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Questionable",
+   "injury": "Left IT Band Strain",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Devin Carter",
+   "status": "Doubtful",
+   "injury": "Right Wrist Sprain",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "status": "Questionable",
+   "injury": "Rest",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jayson Tatum",
+   "status": "Questionable",
+   "injury": "Rest",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Out",
+   "injury": "Right Ankle Soreness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Michael Porter",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Saddiq Bey",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Questionable"
   }
  ]
 }
