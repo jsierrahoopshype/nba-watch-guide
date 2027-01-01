@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2027-01-01T13:25:56+00:00",
+ "fetched_at": "2027-01-01T22:51:17+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8998,
+ "row_count": 9016,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -63247,6 +63247,134 @@
    "injury": "Right Foot Injury",
    "date": "2026-12-31",
    "prevStatus": "Available"
+  },
+  {
+   "player": "Devin Carter",
+   "status": "Out",
+   "injury": "Right Wrist Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Mitchell Robinson",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jayson Tatum",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Marcus Smart",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Darius Garland",
+   "status": "Out",
+   "injury": "Left Ankle Injury Management",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Ryan Rollins",
+   "status": "Questionable",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephon Castle",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Julian Champagnie",
+   "status": "Out",
+   "injury": "Rest",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Baba Miller",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2026-12-31",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Will Riley",
+   "status": "Out",
+   "injury": "Migraine",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Alex Sarr",
+   "status": "Available",
+   "injury": "Right Thumb Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Josh Giddey",
+   "status": "Questionable",
+   "injury": "Right Low Back Spasms",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Karim Lopez",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out",
+   "eta": "6-9 months"
+  },
+  {
+   "player": "Karim Lopez",
+   "status": "Out",
+   "injury": "Right Hamstring Strain",
+   "date": "2026-12-11",
+   "prevStatus": "Out",
+   "eta": "6-7 months"
+  },
+  {
+   "player": "Grant Williams",
+   "status": "Available",
+   "injury": "Personal Reasons",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jarrett Allen",
+   "status": "Questionable",
+   "injury": "Right Knee Injury Management",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jaylon Tyson",
+   "status": "Questionable",
+   "injury": "Right Ankle Injury Management",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Terrence Shannon",
+   "status": "Questionable",
+   "injury": "Left Wrist Contusion",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
   }
  ]
 }
