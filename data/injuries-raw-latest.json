@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2027-01-01T05:10:19+00:00",
+ "fetched_at": "2027-01-01T10:10:18+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 8996,
+ "row_count": 8998,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -63233,6 +63233,20 @@
    "injury": "Illness",
    "date": "2026-12-31",
    "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Left Game",
+   "injury": "Right Plantar Fasciitis",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Left Game",
+   "injury": "Right Foot Injury",
+   "date": "2026-12-31",
+   "prevStatus": "Available"
   }
  ]
 }
