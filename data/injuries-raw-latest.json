@@ -1,8 +1,8 @@
 {
  "_note": "Raw upstream availability feed, saved on every refresh so there is always a copy to fall back on and to compare the next fetch against. Not served to readers.",
- "fetched_at": "2027-01-01T22:51:17+00:00",
+ "fetched_at": "2027-01-02T01:53:07+00:00",
  "source_id": "hoopsmatic-depth-charts-injuries",
- "row_count": 9016,
+ "row_count": 9046,
  "rows": [
   {
    "player": "Fred VanVleet",
@@ -63375,6 +63375,217 @@
    "injury": "Left Wrist Contusion",
    "date": "2027-01-01",
    "prevStatus": "Out"
+  },
+  {
+   "player": "Trevon Brazile",
+   "status": "Available",
+   "injury": "Right Thumb Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Saddiq Bey",
+   "status": "Probable",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Questionable",
+   "injury": "Right Ankle Soreness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Herb Jones",
+   "status": "Questionable",
+   "injury": "Right Ankle Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Michael Porter",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Zion Williamson",
+   "status": "Probable",
+   "injury": "Lower Back Pain",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Walker Kessler",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Tim Hardaway Jr",
+   "status": "Questionable",
+   "injury": "Head Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Pelle Larsson",
+   "status": "Probable",
+   "injury": "Left Ankle Soreness",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Ryan Rollins",
+   "status": "Out",
+   "injury": "Lumbar Spine Spasm",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Jakob Poeltl",
+   "status": "Out",
+   "injury": "Right Rib Contusion",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Immanuel Quickley",
+   "status": "Available",
+   "injury": "Right Finger Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Kentavious Caldwell-Pope",
+   "status": "Out",
+   "injury": "Left Toe Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "VJ Edgecombe",
+   "status": "Out",
+   "injury": "Lumbar Spine Contusion",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "OG Anunoby",
+   "status": "Questionable",
+   "injury": "Left Toe Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Out",
+   "injury": "Right Foot Injury",
+   "date": "2027-01-01",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Doubtful",
+   "injury": "Right Calf Injury Recovery",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Jordan Clarkson",
+   "status": "Out",
+   "injury": "Right Foot Soreness",
+   "date": "2027-01-01",
+   "prevStatus": "Left Game"
+  },
+  {
+   "player": "Landry Shamet",
+   "status": "Doubtful",
+   "injury": "Right Shoulder Soreness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Cooper Flagg",
+   "status": "Out",
+   "injury": "Right Arm Contusion",
+   "date": "2027-01-01",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Daniel Gafford",
+   "status": "Out",
+   "injury": "Left Knee Sprain",
+   "date": "2027-01-01",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Caleb Martin",
+   "status": "Out",
+   "injury": "Left Ankle Contusion",
+   "date": "2027-01-01",
+   "prevStatus": "Doubtful"
+  },
+  {
+   "player": "Tari Eason",
+   "status": "Available",
+   "injury": "Left IT Band Strain",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Marcus Smart",
+   "status": "Out",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Questionable"
+  },
+  {
+   "player": "Dejounte Murray",
+   "status": "Available",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "De'Andre Hunter",
+   "status": "Questionable",
+   "injury": "Right Hip Soreness / Tightness",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Stephen Curry",
+   "status": "Probable",
+   "injury": "Right Knee Contusion / Bone Bruise",
+   "date": "2027-01-01",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Ja Morant",
+   "status": "Questionable",
+   "injury": "Illness",
+   "date": "2027-01-01",
+   "prevStatus": "Available"
+  },
+  {
+   "player": "Gary Payton II",
+   "status": "Out",
+   "injury": "Left Knee Injury Management",
+   "date": "2026-12-30",
+   "prevStatus": "Out"
+  },
+  {
+   "player": "Brandin Podziemski",
+   "status": "Out",
+   "injury": "Left Oblique Tear",
+   "date": "2026-12-31",
+   "prevStatus": "Out",
+   "eta": "2-3 weeks"
   }
  ]
 }
